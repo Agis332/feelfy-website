@@ -825,13 +825,20 @@
       align-items: center;
       justify-content: center;
       cursor: pointer;
-      transition: background 0.16s ease, border-color 0.16s ease, color 0.16s ease;
+      -webkit-tap-highlight-color: transparent;
+      user-select: none;
+      -webkit-user-select: none;
+      outline: none;
     }
 
-    .ring-nav:hover {
-      background: rgba(27, 124, 246, 0.85);
-      border-color: rgba(27, 124, 246, 0.9);
-      color: #ffffff;
+    .ring-nav:hover,
+    .ring-nav:active,
+    .ring-nav:focus,
+    .ring-nav:focus-visible {
+      background: rgba(12, 25, 46, 0.34);
+      border-color: rgba(255, 255, 255, 0.22);
+      color: rgba(255, 255, 255, 0.85);
+      outline: none;
     }
 
     .ring-prev { left: 4px; }
