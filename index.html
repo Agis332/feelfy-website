@@ -705,11 +705,11 @@
     .phone-slide {
       position: absolute;
       inset: 0;
-      border-radius: 38px;
+      border-radius: 32px;
       background: linear-gradient(155deg, #3c4048, #14161a 48%, #25282f);
       border: 1px solid rgba(255, 255, 255, 0.24);
       box-shadow: var(--shadow-deep), inset 0 1px 0 rgba(255, 255, 255, 0.32);
-      padding: 8px;
+      padding: 4px;
       outline: 1px solid transparent;
       -webkit-backface-visibility: hidden;
       backface-visibility: hidden;
@@ -719,10 +719,10 @@
       position: relative;
       width: 100%;
       height: 100%;
-      border-radius: 30px;
+      border-radius: 28px;
       overflow: hidden;
       background: #ffffff;
-      box-shadow: inset 0 0 0 1.5px #0b0d10;
+      box-shadow: inset 0 0 0 1px #0b0d10;
     }
 
     .phone-screen img {
@@ -736,8 +736,8 @@
 
     .phone-glare {
       position: absolute;
-      inset: 8px;
-      border-radius: 30px;
+      inset: 4px;
+      border-radius: 28px;
       pointer-events: none;
       background: linear-gradient(118deg, rgba(255, 255, 255, 0.3) 0%, rgba(255, 255, 255, 0) 38%);
       opacity: 0.5;
@@ -2304,6 +2304,15 @@
       var SCREENS = {
         athlete: [
           {
+            src: 'uploads/athlete-profile.jpg',
+            title: { en: 'Trainer profile', lt: 'Trenerio profilis' },
+            desc: { en: 'Check qualifications, specializations, reviews and book directly.', lt: 'Matyk kvalifikaciją, specializacijas, atsiliepimus ir registruokis.' },
+            tags: {
+              top: { ic: '✓', en: 'Certificates on profile', lt: 'Sertifikatai profilyje' },
+              bottom: { ic: '★', en: 'Reviews after real sessions', lt: 'Atsiliepimai po įvykusių treniruočių' }
+            }
+          },
+          {
             src: 'uploads/athlete-search.jpg',
             title: { en: 'Trainer search', lt: 'Trenerių paieška' },
             desc: { en: 'Filter by sport, city and session type, with clear prices.', lt: 'Filtruoji pagal sporto šaką, miestą ir treniruotės tipą, kainas matai iš karto.' },
@@ -2322,24 +2331,6 @@
             }
           },
           {
-            src: 'uploads/athlete-profile.jpg',
-            title: { en: 'Trainer profile', lt: 'Trenerio profilis' },
-            desc: { en: 'Check qualifications, specializations, reviews and book directly.', lt: 'Matyk kvalifikaciją, specializacijas, atsiliepimus ir registruokis.' },
-            tags: {
-              top: { ic: '✓', en: 'Certificates on profile', lt: 'Sertifikatai profilyje' },
-              bottom: { ic: '★', en: 'Reviews after real sessions', lt: 'Atsiliepimai po įvykusių treniruočių' }
-            }
-          },
-          {
-            src: 'uploads/athlete-calendar.jpg',
-            title: { en: 'Real-time calendar', lt: 'Kalendorius' },
-            desc: { en: "Pick an open time slot straight from your trainer's live schedule.", lt: 'Pasirenki laisvą laiką tiesiai iš realaus trenerio grafiko.' },
-            tags: {
-              top: { ic: '◷', en: 'Live trainer schedule', lt: 'Realus trenerio grafikas' },
-              bottom: { ic: '✓', en: 'Easy session tracking', lt: 'Lengvas sesijų sekimas' }
-            }
-          },
-          {
             src: 'uploads/athlete-bookings.jpg',
             title: { en: 'Your bookings', lt: 'Rezervacijos' },
             desc: { en: 'Keep every upcoming session and status neatly tracked in one tab.', lt: 'Visos tavo būsimos treniruotės ir būsenos vienoje vietoje.' },
@@ -2355,6 +2346,15 @@
             tags: {
               top: { ic: '✦', en: 'Direct trainer chat', lt: 'Tiesioginis pokalbis' },
               bottom: { ic: '●', en: 'No lost DMs or calls', lt: 'Be pasimetusių žinučių' }
+            }
+          },
+          {
+            src: 'uploads/athlete-calendar.jpg',
+            title: { en: 'Real-time calendar', lt: 'Kalendorius' },
+            desc: { en: "Pick an open time slot straight from your trainer's live schedule.", lt: 'Pasirenki laisvą laiką tiesiai iš realaus trenerio grafiko.' },
+            tags: {
+              top: { ic: '◷', en: 'Live trainer schedule', lt: 'Realus trenerio grafikas' },
+              bottom: { ic: '✓', en: 'Easy session tracking', lt: 'Lengvas sesijų sekimas' }
             }
           }
         ],
@@ -2378,15 +2378,6 @@
             }
           },
           {
-            src: 'uploads/trainer-calendar.jpg',
-            title: { en: 'Schedule & calendar', lt: 'Kalendorius' },
-            desc: { en: 'Monthly overview with active coaching days and open time slots.', lt: 'Mėnesio vaizdas su pažymėtomis dienomis ir laisvais laikais.' },
-            tags: {
-              top: { ic: '◷', en: 'Live open time slots', lt: 'Laisvų laikų valdymas' },
-              bottom: { ic: '✓', en: 'Easy session tracking', lt: 'Lengvas sesijų stebėjimas' }
-            }
-          },
-          {
             src: 'uploads/trainer-sessions.jpg',
             title: { en: 'Sessions', lt: 'Sesijos' },
             desc: { en: 'Manage new requests, upcoming sessions and client details cleanly.', lt: 'Tvarkyk naujas užklausas, būsimas sesijas ir klientų informaciją.' },
@@ -2396,12 +2387,12 @@
             }
           },
           {
-            src: 'uploads/trainer-reviews.jpg',
-            title: { en: 'Client reviews', lt: 'Atsiliepimai' },
-            desc: { en: 'Overall rating breakdown and direct replies to your clients.', lt: 'Bendras reitingas, vertinimai ir atsakymai klientams.' },
+            src: 'uploads/trainer-calendar.jpg',
+            title: { en: 'Schedule & calendar', lt: 'Kalendorius' },
+            desc: { en: 'Monthly overview with active coaching days and open time slots.', lt: 'Mėnesio vaizdas su pažymėtomis dienomis ir laisvais laikais.' },
             tags: {
-              top: { ic: '★', en: 'Reviews from real clients', lt: 'Tikrų klientų atsiliepimai' },
-              bottom: { ic: '✦', en: 'Direct client replies', lt: 'Tiesioginiai atsakymai klientams' }
+              top: { ic: '◷', en: 'Live open time slots', lt: 'Laisvų laikų valdymas' },
+              bottom: { ic: '✓', en: 'Easy session tracking', lt: 'Lengvas sesijų stebėjimas' }
             }
           },
           {
@@ -2411,6 +2402,15 @@
             tags: {
               top: { ic: '●', en: 'Instant booking alerts', lt: 'Momentiniai pranešimai' },
               bottom: { ic: '✓', en: 'Never miss a request', lt: 'Nepraleisk nė vienos užklausos' }
+            }
+          },
+          {
+            src: 'uploads/trainer-reviews.jpg',
+            title: { en: 'Client reviews', lt: 'Atsiliepimai' },
+            desc: { en: 'Overall rating breakdown and direct replies to your clients.', lt: 'Bendras reitingas, vertinimai ir atsakymai klientams.' },
+            tags: {
+              top: { ic: '★', en: 'Reviews from real clients', lt: 'Tikrų klientų atsiliepimai' },
+              bottom: { ic: '✦', en: 'Direct client replies', lt: 'Tiesioginiai atsakymai klientams' }
             }
           }
         ]
