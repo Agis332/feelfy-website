@@ -56,6 +56,7 @@
 
     *, *::before, *::after {
       box-sizing: border-box;
+      -webkit-tap-highlight-color: transparent;
     }
 
     html {
@@ -3214,9 +3215,21 @@
       function scrollToJoin(targetRole) {
         setMenuOpen(false);
         if (targetRole) setRole(targetRole);
-        var isTouchOrMobile = window.innerWidth < 920 || (window.matchMedia && window.matchMedia('(pointer: coarse)').matches);
+        var isStacked = window.innerWidth < 920;
+        var isTouchOrMobile = isStacked || (window.matchMedia && window.matchMedia('(pointer: coarse)').matches);
         var el = document.getElementById('waitlist');
-        if (el) el.scrollIntoView({ behavior: 'smooth', block: isTouchOrMobile ? 'start' : 'center' });
+        if (isStacked) {
+          var storesEl = document.querySelector('#waitlist .pass-stores');
+          var targetEl = storesEl || el;
+          if (targetEl) {
+            var navInner = document.querySelector('.site-nav .nav-inner');
+            var navHeight = navInner ? navInner.getBoundingClientRect().height : 66;
+            var targetY = targetEl.getBoundingClientRect().top + window.scrollY - navHeight - 12;
+            window.scrollTo({ top: Math.max(0, targetY), behavior: 'smooth' });
+          }
+        } else if (el) {
+          el.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        }
         if (!isTouchOrMobile) {
           setTimeout(function () {
             if (!state.submitted && emailInput) emailInput.focus({ preventScroll: true });
