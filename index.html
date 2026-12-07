@@ -2312,7 +2312,7 @@
       'use strict';
 
       var SUPABASE_URL = 'https://kskjnigieybpzmvakblm.supabase.co/rest/v1/waitlist';
-      var SUPABASE_ANON = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Imtza2puaWdpZXlicHptdmFrYmxtIiwicm9sZSI6ImFub24iLCJpYXQiOjE3ODI5MDQyNzksImV4cCI6MjA5ODQ4MDI3OX0.pUs0lQ4xr8cE4sqFJUHq429-DYjg5PBT9zbg3QiAZK0';
+      var SUPABASE_KEY = 'sb_publishable_2TivNVD_pofT1OgL77nXBQ_QpPsvmXj';
 
       var CHECK_SVG = '<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>';
 
@@ -3368,8 +3368,8 @@
           var res = await fetch(SUPABASE_URL, {
             method: 'POST',
             headers: {
-              'apikey': SUPABASE_ANON,
-              'Authorization': 'Bearer ' + SUPABASE_ANON,
+              'apikey': SUPABASE_KEY,
+              'Authorization': 'Bearer ' + SUPABASE_KEY,
               'Content-Type': 'application/json',
               'Prefer': 'return=minimal'
             },
