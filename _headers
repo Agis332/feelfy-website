@@ -5,12 +5,19 @@
   Referrer-Policy: strict-origin-when-cross-origin
   Permissions-Policy: camera=(), microphone=(), geolocation=()
 
-# Main landing page and privacy page: scoped individually (not under /*) so
-# /session-report keeps its own stricter, single Content-Security-Policy header.
+# Main landing page (with its Lithuanian page, /lt) and privacy page: scoped
+# individually (not under /*) so /session-report keeps its own stricter, single
+# Content-Security-Policy header.
 /
   Content-Security-Policy: default-src 'none'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self'; connect-src 'self' https://kskjnigieybpzmvakblm.supabase.co; base-uri 'none'; form-action 'none'; frame-ancestors 'none'
 
 /index.html
+  Content-Security-Policy: default-src 'none'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self'; connect-src 'self' https://kskjnigieybpzmvakblm.supabase.co; base-uri 'none'; form-action 'none'; frame-ancestors 'none'
+
+/lt
+  Content-Security-Policy: default-src 'none'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self'; connect-src 'self' https://kskjnigieybpzmvakblm.supabase.co; base-uri 'none'; form-action 'none'; frame-ancestors 'none'
+
+/lt.html
   Content-Security-Policy: default-src 'none'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self'; connect-src 'self' https://kskjnigieybpzmvakblm.supabase.co; base-uri 'none'; form-action 'none'; frame-ancestors 'none'
 
 /privacy

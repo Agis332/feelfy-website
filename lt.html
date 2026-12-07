@@ -1,0 +1,3463 @@
+<!DOCTYPE html>
+<!-- Built from index.html by scripts/build-lt.mjs; never edit this file by hand. -->
+<html lang="lt">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Feelfy — asmeniniai ir sporto treneriai visoje Lietuvoje</title>
+  <meta name="description" content="Vienoje programėlėje atrask savo sporto trenerį visoje Lietuvoje: rinkis pagal sporto šaką ir miestą, matyk skaidrias kainas, laisvus laikus ir rezervuok telefone.">
+  <link rel="canonical" href="https://feelfy.app/lt">
+  <link rel="alternate" hreflang="en" href="https://feelfy.app/">
+  <link rel="alternate" hreflang="lt" href="https://feelfy.app/lt">
+  <link rel="alternate" hreflang="x-default" href="https://feelfy.app/">
+
+  <link rel="icon" type="image/png" sizes="192x192" href="uploads/favicon.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="uploads/apple-touch-icon.png">
+
+  <meta property="og:title" content="Feelfy — asmeniniai ir sporto treneriai visoje Lietuvoje">
+  <meta property="og:description" content="Vienoje programėlėje atrask savo sporto trenerį visoje Lietuvoje: rinkis pagal sporto šaką ir miestą, matyk skaidrias kainas, laisvus laikus ir rezervuok telefone.">
+  <meta property="og:url" content="https://feelfy.app/lt">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://feelfy.app/uploads/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://feelfy.app/uploads/og-image.png">
+
+  <style>
+    /* Self-hosted fonts (SportMatch PLAN.md W1 F6): Google Fonts' own files and @font-face rules,
+       latin and latin-ext only, so a visit sends nothing to Google. Licenses: fonts/OFL-*.txt. */
+    /* Archivo 500, latin-ext */
+    @font-face { font-family: 'Archivo'; font-style: normal; font-weight: 500; font-display: swap; src: url(/fonts/archivo-latin-ext.woff2) format('woff2'); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+    /* Archivo 500, latin */
+    @font-face { font-family: 'Archivo'; font-style: normal; font-weight: 500; font-display: swap; src: url(/fonts/archivo-latin.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+    /* Archivo 600, latin-ext */
+    @font-face { font-family: 'Archivo'; font-style: normal; font-weight: 600; font-display: swap; src: url(/fonts/archivo-latin-ext.woff2) format('woff2'); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+    /* Archivo 600, latin */
+    @font-face { font-family: 'Archivo'; font-style: normal; font-weight: 600; font-display: swap; src: url(/fonts/archivo-latin.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+    /* Archivo 700, latin-ext */
+    @font-face { font-family: 'Archivo'; font-style: normal; font-weight: 700; font-display: swap; src: url(/fonts/archivo-latin-ext.woff2) format('woff2'); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+    /* Archivo 700, latin */
+    @font-face { font-family: 'Archivo'; font-style: normal; font-weight: 700; font-display: swap; src: url(/fonts/archivo-latin.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+    /* Archivo 800, latin-ext */
+    @font-face { font-family: 'Archivo'; font-style: normal; font-weight: 800; font-display: swap; src: url(/fonts/archivo-latin-ext.woff2) format('woff2'); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+    /* Archivo 800, latin */
+    @font-face { font-family: 'Archivo'; font-style: normal; font-weight: 800; font-display: swap; src: url(/fonts/archivo-latin.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+    /* JetBrains Mono 400, latin-ext */
+    @font-face { font-family: 'JetBrains Mono'; font-style: normal; font-weight: 400; font-display: swap; src: url(/fonts/jetbrains-mono-latin-ext.woff2) format('woff2'); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+    /* JetBrains Mono 400, latin */
+    @font-face { font-family: 'JetBrains Mono'; font-style: normal; font-weight: 400; font-display: swap; src: url(/fonts/jetbrains-mono-latin.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+    /* JetBrains Mono 500, latin-ext */
+    @font-face { font-family: 'JetBrains Mono'; font-style: normal; font-weight: 500; font-display: swap; src: url(/fonts/jetbrains-mono-latin-ext.woff2) format('woff2'); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+    /* JetBrains Mono 500, latin */
+    @font-face { font-family: 'JetBrains Mono'; font-style: normal; font-weight: 500; font-display: swap; src: url(/fonts/jetbrains-mono-latin.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+    /* Mulish 400, latin-ext */
+    @font-face { font-family: 'Mulish'; font-style: normal; font-weight: 400; font-display: swap; src: url(/fonts/mulish-latin-ext.woff2) format('woff2'); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+    /* Mulish 400, latin */
+    @font-face { font-family: 'Mulish'; font-style: normal; font-weight: 400; font-display: swap; src: url(/fonts/mulish-latin.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+    /* Mulish 500, latin-ext */
+    @font-face { font-family: 'Mulish'; font-style: normal; font-weight: 500; font-display: swap; src: url(/fonts/mulish-latin-ext.woff2) format('woff2'); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+    /* Mulish 500, latin */
+    @font-face { font-family: 'Mulish'; font-style: normal; font-weight: 500; font-display: swap; src: url(/fonts/mulish-latin.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+    /* Mulish 600, latin-ext */
+    @font-face { font-family: 'Mulish'; font-style: normal; font-weight: 600; font-display: swap; src: url(/fonts/mulish-latin-ext.woff2) format('woff2'); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+    /* Mulish 600, latin */
+    @font-face { font-family: 'Mulish'; font-style: normal; font-weight: 600; font-display: swap; src: url(/fonts/mulish-latin.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+    /* Mulish 700, latin-ext */
+    @font-face { font-family: 'Mulish'; font-style: normal; font-weight: 700; font-display: swap; src: url(/fonts/mulish-latin-ext.woff2) format('woff2'); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+    /* Mulish 700, latin */
+    @font-face { font-family: 'Mulish'; font-style: normal; font-weight: 700; font-display: swap; src: url(/fonts/mulish-latin.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+  </style>
+
+  <style>
+    :root {
+      --bg: #fefdfa;
+      --surface: #ffffff;
+      --sand: #f4f2ec;
+      --sand-dark: #eae7df;
+      --border: #e4e1d8;
+      --border-strong: #d1cec4;
+      --ink: #111111;
+      --ink-soft: #4e4d48;
+      --ink-muted: #76756f;
+      --navy: #0c192e;
+      --navy-mid: #132542;
+      --navy-border: rgba(255, 255, 255, 0.12);
+      --blue: #1b7cf6;
+      --blue-hover: #0e66d8;
+      --blue-glow: #5aa4ff;
+      --blue-soft: #e9f2fe;
+      --green: #15803d;
+      --green-soft: #ecfdf3;
+      --red: #c93434;
+      --red-soft: #fef2f2;
+      --font-display: 'Archivo', system-ui, -apple-system, sans-serif;
+      --font-body: 'Mulish', system-ui, -apple-system, sans-serif;
+      --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+      --container: 1240px;
+      --shadow-card: 0 12px 34px rgba(12, 25, 46, 0.06), 0 1px 2px rgba(12, 25, 46, 0.04);
+      --shadow-deep: 0 30px 64px rgba(4, 12, 26, 0.48);
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      overflow-x: clip;
+    }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font-family: var(--font-body);
+      font-size: 16px;
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: clip;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button, input {
+      font-family: inherit;
+    }
+
+    button:focus-visible,
+    a:focus-visible,
+    input:focus-visible {
+      outline: 2px solid var(--blue);
+      outline-offset: 2px;
+    }
+
+    .container {
+      width: 100%;
+      max-width: var(--container);
+      margin: 0 auto;
+      padding: 0 14px;
+    }
+
+    @media (min-width: 480px) {
+      .container {
+        padding: 0 20px;
+      }
+    }
+
+    @media (min-width: 768px) {
+      .container {
+        padding: 0 32px;
+      }
+    }
+
+    /* Dark Sticky Header (v4 Style) */
+    .site-nav {
+      position: sticky;
+      top: 0;
+      z-index: 500;
+      background: rgba(12, 25, 46, 0.92);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border-bottom: 1px solid var(--navy-border);
+    }
+
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      min-height: 66px;
+    }
+
+    .brand-badge {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 0 4px;
+      border-radius: 12px;
+      background: #fefdfa;
+      height: 38px;
+      overflow: hidden;
+      flex-shrink: 0;
+    }
+
+    .brand-badge img {
+      height: 40px;
+      width: auto;
+      display: block;
+      margin: -2px -5px;
+    }
+
+    @media (min-width: 420px) {
+      .brand-badge {
+        height: 40px;
+        padding: 0 5px;
+      }
+      .brand-badge img {
+        height: 43px;
+        margin: -2px -5px;
+      }
+    }
+
+    @media (min-width: 480px) {
+      .brand-badge {
+        height: 46px;
+        padding: 0 7px;
+      }
+      .brand-badge img {
+        height: 50px;
+        margin: -2px -6px;
+      }
+    }
+
+    .nav-center {
+      display: none;
+      align-items: center;
+      gap: 26px;
+      font-size: 14.5px;
+      font-weight: 600;
+      color: rgba(255, 255, 255, 0.78);
+    }
+
+    @media (min-width: 1024px) {
+      .nav-center {
+        display: flex;
+      }
+    }
+
+    .nav-center a {
+      padding: 8px 4px;
+      transition: color 0.16s ease;
+    }
+
+    .nav-center a:hover {
+      color: #ffffff;
+    }
+
+    .nav-right {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-shrink: 0;
+    }
+
+    @media (min-width: 480px) {
+      .nav-right {
+        gap: 10px;
+      }
+    }
+
+    .lang-box {
+      display: inline-flex;
+      padding: 3px;
+      border-radius: 11px;
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      gap: 2px;
+    }
+
+    .lang-box-desktop {
+      display: none;
+    }
+
+    @media (min-width: 1024px) {
+      .lang-box-desktop {
+        display: inline-flex;
+      }
+    }
+
+    .lang-btn {
+      min-width: 42px;
+      min-height: 40px;
+      padding: 6px 11px;
+      border: 0;
+      border-radius: 8px;
+      background: transparent;
+      color: rgba(255, 255, 255, 0.72);
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: 13px;
+      cursor: pointer;
+      transition: background 0.16s ease, color 0.16s ease;
+    }
+
+    .lang-btn[aria-pressed="true"] {
+      background: #ffffff;
+      color: var(--navy);
+    }
+
+    @media (min-width: 1024px) {
+      .lang-btn {
+        min-height: 36px;
+      }
+    }
+
+    .nav-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 42px;
+      padding: 0 14px;
+      border-radius: 11px;
+      background: var(--blue);
+      color: #ffffff;
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: 13px;
+      white-space: nowrap;
+      transition: background 0.16s ease, transform 0.15s ease;
+    }
+
+    .nav-btn:hover {
+      background: var(--blue-hover);
+      transform: translateY(-1px);
+    }
+
+    @media (min-width: 480px) {
+      .nav-btn {
+        min-height: 44px;
+        padding: 0 18px;
+        font-size: 14px;
+      }
+    }
+
+    /* Mobile / Narrow-Screen Menu Toggle (hidden once full horizontal nav bar is visible at >=1024px) */
+    .menu-toggle {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 42px;
+      height: 42px;
+      padding: 0;
+      border-radius: 11px;
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      background: rgba(255, 255, 255, 0.08);
+      color: #ffffff;
+      cursor: pointer;
+      flex-shrink: 0;
+      transition: background 0.16s ease, border-color 0.16s ease;
+    }
+
+    .menu-toggle:hover {
+      background: rgba(255, 255, 255, 0.16);
+    }
+
+    .menu-toggle[aria-expanded="true"] {
+      background: rgba(27, 124, 246, 0.28);
+      border-color: rgba(90, 164, 255, 0.55);
+    }
+
+    .menu-toggle .ic-close {
+      display: none;
+    }
+
+    .menu-toggle[aria-expanded="true"] .ic-open {
+      display: none;
+    }
+
+    .menu-toggle[aria-expanded="true"] .ic-close {
+      display: block;
+    }
+
+    @media (min-width: 480px) {
+      .menu-toggle {
+        width: 44px;
+        height: 44px;
+      }
+    }
+
+    .mobile-menu {
+      display: none;
+      border-top: 1px solid var(--navy-border);
+      background: rgba(12, 25, 46, 0.98);
+      padding: 10px 0 14px;
+    }
+
+    .mobile-menu.is-open {
+      display: block;
+    }
+
+    .mobile-menu-links {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .mobile-menu-links a {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      min-height: 48px;
+      padding: 10px 14px;
+      border-radius: 12px;
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: 16px;
+      color: rgba(255, 255, 255, 0.9);
+      transition: background 0.15s ease, color 0.15s ease;
+    }
+
+    .mobile-menu-links a:hover {
+      background: rgba(255, 255, 255, 0.08);
+      color: #ffffff;
+    }
+
+    .mobile-menu-arrow {
+      color: rgba(140, 193, 255, 0.72);
+      font-size: 16px;
+    }
+
+    .mobile-menu-lang {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-top: 8px;
+      padding: 12px 14px 4px;
+      border-top: 1px solid var(--navy-border);
+    }
+
+    .mobile-menu-lang-lbl {
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: 14px;
+      color: rgba(255, 255, 255, 0.72);
+    }
+
+    @media (min-width: 1024px) {
+      .menu-toggle,
+      .mobile-menu {
+        display: none !important;
+      }
+    }
+
+    /* Dark Athletic Hero (v4 Dark Canvas + v2 Copy + Rotating 3D Phone Ring with Floating Side Tags) */
+    .dark-hero {
+      position: relative;
+      background: var(--navy);
+      color: #ffffff;
+      padding: 28px 0 46px;
+      overflow: hidden;
+      background-image:
+        radial-gradient(680px 500px at 78% 42%, rgba(27, 124, 246, 0.34), transparent 70%),
+        radial-gradient(540px 380px at 10% 88%, rgba(27, 124, 246, 0.15), transparent 72%),
+        linear-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+      background-size: auto, auto, 56px 56px, 56px 56px;
+    }
+
+    @media (min-width: 1024px) {
+      .dark-hero {
+        padding: 40px 0 54px;
+      }
+    }
+
+    .hero-split {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 32px;
+      align-items: center;
+    }
+
+    @media (min-width: 1024px) {
+      .hero-split {
+        grid-template-columns: minmax(0, 1.02fr) minmax(0, 0.98fr);
+        gap: clamp(28px, 4vw, 56px);
+      }
+    }
+
+    .hero-left {
+      min-width: 0;
+    }
+
+    .hero-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 13px;
+      border-radius: 99px;
+      background: rgba(27, 124, 246, 0.18);
+      border: 1px solid rgba(90, 164, 255, 0.32);
+      color: #8cc1ff;
+      font-family: var(--font-mono);
+      font-size: clamp(10px, 2.55vw, 12px);
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      white-space: nowrap;
+      max-width: 100%;
+      margin-bottom: 16px;
+    }
+
+    .hero-tag-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--blue-glow);
+      box-shadow: 0 0 12px var(--blue-glow);
+      flex-shrink: 0;
+    }
+
+    .dark-hero h1 {
+      font-family: var(--font-display);
+      font-weight: 800;
+      font-size: clamp(36px, 4.8vw, 60px);
+      line-height: 1.02;
+      letter-spacing: -0.04em;
+      margin: 0 0 16px;
+      text-wrap: balance;
+    }
+
+    .dark-hero h1 .hl {
+      color: var(--blue-glow);
+    }
+
+    .hero-desc {
+      font-size: clamp(16px, 1.4vw, 19px);
+      line-height: 1.55;
+      color: rgba(255, 255, 255, 0.8);
+      margin: 0 0 20px;
+      max-width: 56ch;
+      text-wrap: pretty;
+    }
+
+    .hero-checks {
+      list-style: none;
+      padding: 0;
+      margin: 0 0 26px;
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 10px 18px;
+    }
+
+    @media (min-width: 540px) {
+      .hero-checks {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    .hero-checks li {
+      display: flex;
+      align-items: center;
+      gap: 9px;
+      font-size: 15px;
+      font-weight: 600;
+      color: rgba(255, 255, 255, 0.94);
+    }
+
+    .hero-check-ic {
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      background: rgba(27, 124, 246, 0.25);
+      border: 1px solid rgba(90, 164, 255, 0.35);
+      color: #8cc1ff;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .hero-cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .hero-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      min-height: 52px;
+      padding: 12px 26px;
+      border-radius: 14px;
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: 16px;
+      cursor: pointer;
+      border: 0;
+      transition: transform 0.15s ease, background 0.16s ease;
+    }
+
+    .hero-btn-blue {
+      background: var(--blue);
+      color: #ffffff;
+      box-shadow: 0 14px 32px rgba(27, 124, 246, 0.36);
+    }
+
+    .hero-btn-blue:hover {
+      background: var(--blue-hover);
+      transform: translateY(-1px);
+    }
+
+    .hero-btn-ghost {
+      background: rgba(255, 255, 255, 0.08);
+      color: #ffffff;
+      border: 1px solid rgba(255, 255, 255, 0.18);
+    }
+
+    .hero-btn-ghost:hover {
+      background: rgba(255, 255, 255, 0.14);
+      transform: translateY(-1px);
+    }
+
+    @media (max-width: 479px) {
+      .hero-btn {
+        width: 100%;
+      }
+    }
+
+    /* Right Hero: Dark Glowing Stage + Rotating 3D Phone Ring + Floating Side Tags */
+    .ring-panel {
+      position: relative;
+      z-index: 1;
+      isolation: isolate;
+      border-radius: 30px;
+      background: rgba(19, 37, 66, 0.62);
+      border: 1px solid rgba(255, 255, 255, 0.13);
+      background-image:
+        radial-gradient(460px 360px at 50% 48%, rgba(27, 124, 246, 0.35), transparent 72%);
+      padding: 18px 16px 18px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      overflow: hidden;
+      user-select: none;
+      -webkit-user-select: none;
+      touch-action: pan-y;
+    }
+
+    @media (min-width: 1024px) {
+      .ring-panel {
+        padding: 20px 24px 18px;
+      }
+    }
+
+    .ring-top {
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      z-index: 8;
+      margin-bottom: 8px;
+    }
+
+    .ring-kicker {
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: rgba(255, 255, 255, 0.72);
+    }
+
+    .mode-switch {
+      display: inline-flex;
+      padding: 3px;
+      border-radius: 12px;
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      gap: 2px;
+    }
+
+    .mode-btn {
+      min-height: 44px;
+      padding: 8px 14px;
+      border: 0;
+      border-radius: 9px;
+      background: transparent;
+      color: rgba(255, 255, 255, 0.85);
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: 13px;
+      cursor: pointer;
+      transition: background 0.16s ease, color 0.16s ease;
+    }
+
+    .mode-btn[aria-pressed="true"] {
+      background: #ffffff;
+      color: var(--navy);
+    }
+
+    @media (min-width: 1024px) {
+      .mode-btn {
+        min-height: 36px;
+        padding: 6px 13px;
+      }
+    }
+
+    .ring-stage {
+      position: relative;
+      width: 100%;
+      height: 448px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: grab;
+    }
+
+    .ring-stage:active {
+      cursor: grabbing;
+    }
+
+    @media (min-width: 1024px) {
+      .ring-stage {
+        height: 474px;
+      }
+    }
+
+    .ring-persp {
+      position: relative;
+      perspective: 1100px;
+      -webkit-perspective: 1100px;
+      perspective-origin: 50% 50%;
+      -webkit-perspective-origin: 50% 50%;
+    }
+
+    @media (min-width: 1024px) {
+      .ring-persp {
+        perspective: 1200px;
+        -webkit-perspective: 1200px;
+      }
+    }
+
+    .phone-tilt {
+      position: relative;
+      width: 204px;
+      height: 431px;
+      transform-style: preserve-3d;
+      -webkit-transform-style: preserve-3d;
+    }
+
+    @media (min-width: 1024px) {
+      .phone-tilt {
+        width: 216px;
+        height: 457px;
+      }
+    }
+
+    .phone-ring {
+      position: absolute;
+      inset: 0;
+      transform-style: preserve-3d;
+      -webkit-transform-style: preserve-3d;
+    }
+
+    .phone-slide {
+      position: absolute;
+      inset: 0;
+      border-radius: 32px;
+      background: linear-gradient(155deg, #3c4048, #14161a 48%, #25282f);
+      border: 1px solid rgba(255, 255, 255, 0.24);
+      box-shadow: var(--shadow-deep), inset 0 1px 0 rgba(255, 255, 255, 0.32);
+      padding: 4px;
+      outline: 1px solid transparent;
+      -webkit-backface-visibility: hidden;
+      backface-visibility: hidden;
+    }
+
+    .phone-screen {
+      position: relative;
+      width: 100%;
+      height: 100%;
+      border-radius: 28px;
+      overflow: hidden;
+      background: #ffffff;
+      box-shadow: inset 0 0 0 1px #0b0d10;
+    }
+
+    .phone-screen img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: top center;
+      display: block;
+      pointer-events: none;
+    }
+
+    .phone-glare {
+      position: absolute;
+      inset: 4px;
+      border-radius: 28px;
+      pointer-events: none;
+      background: linear-gradient(118deg, rgba(255, 255, 255, 0.3) 0%, rgba(255, 255, 255, 0) 38%);
+      opacity: 0.5;
+    }
+
+    /* Floating Glass Side Tags (Dynamic Per Screen) */
+    .side-tag {
+      position: absolute;
+      z-index: 120;
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 8px 12px;
+      border-radius: 13px;
+      background: rgba(254, 253, 250, 0.72);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      border: 1px solid rgba(255, 255, 255, 0.45);
+      color: var(--ink);
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: 12px;
+      box-shadow: 0 14px 30px rgba(4, 12, 26, 0.32);
+      white-space: nowrap;
+      pointer-events: none;
+      transition: opacity 0.22s ease, transform 0.22s ease;
+    }
+
+    .side-tag.is-updating {
+      opacity: 0.45;
+      transform: translateY(3px);
+    }
+
+    .side-tag-ic {
+      width: 20px;
+      height: 20px;
+      border-radius: 50%;
+      background: var(--blue-soft);
+      color: var(--blue);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 11px;
+    }
+
+    .side-tag-top {
+      top: 4px;
+      right: -6px;
+    }
+
+    .side-tag-bottom {
+      bottom: 6px;
+      left: -6px;
+    }
+
+    @media (min-width: 640px) {
+      .side-tag {
+        font-size: 12.5px;
+        padding: 9px 13px;
+      }
+      .side-tag-top {
+        top: 8px;
+        right: -6px;
+      }
+      .side-tag-bottom {
+        bottom: 10px;
+        left: -6px;
+      }
+    }
+
+    @media (min-width: 1024px) {
+      .side-tag-top {
+        top: 6px;
+        right: -12px;
+      }
+      .side-tag-bottom {
+        bottom: 8px;
+        left: -12px;
+      }
+    }
+
+    .ring-nav {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      z-index: 130;
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      background: rgba(12, 25, 46, 0.34);
+      backdrop-filter: blur(6px);
+      -webkit-backdrop-filter: blur(6px);
+      color: rgba(255, 255, 255, 0.85);
+      font-family: var(--font-display);
+      font-size: 22px;
+      line-height: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      -webkit-tap-highlight-color: transparent;
+      user-select: none;
+      -webkit-user-select: none;
+      outline: none;
+    }
+
+    .ring-nav:hover,
+    .ring-nav:active,
+    .ring-nav:focus,
+    .ring-nav:focus-visible {
+      background: rgba(12, 25, 46, 0.34);
+      border-color: rgba(255, 255, 255, 0.22);
+      color: rgba(255, 255, 255, 0.85);
+      outline: none;
+    }
+
+    .ring-prev { left: 4px; }
+    .ring-next { right: 4px; }
+
+    @media (min-width: 640px) {
+      .ring-prev { left: 12px; }
+      .ring-next { right: 12px; }
+    }
+
+    .ring-caption {
+      position: relative;
+      z-index: 8;
+      text-align: center;
+      max-width: 400px;
+      margin-top: 8px;
+    }
+
+    .ring-step-row {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 4px;
+    }
+
+    .ring-step-badge {
+      font-family: var(--font-mono);
+      font-size: 11px;
+      color: #8cc1ff;
+      background: rgba(27, 124, 246, 0.24);
+      padding: 2px 8px;
+      border-radius: 99px;
+    }
+
+    .ring-title {
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: 18px;
+      margin: 0;
+      color: #ffffff;
+    }
+
+    .ring-desc {
+      margin: 4px 0 4px;
+      font-size: 14px;
+      line-height: 1.45;
+      color: rgba(255, 255, 255, 0.82);
+      min-height: 40px;
+    }
+
+    .ring-dots {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .dot-btn {
+      min-width: 44px;
+      min-height: 44px;
+      padding: 0;
+      border: 0;
+      background: transparent;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .dot-btn::after {
+      content: '';
+      width: 8px;
+      height: 8px;
+      border-radius: 99px;
+      background: rgba(255, 255, 255, 0.34);
+      transition: width 0.2s ease, background 0.2s ease;
+    }
+
+    .dot-btn[aria-current="true"]::after {
+      width: 24px;
+      background: var(--blue-glow);
+    }
+
+    .ring-disclaimer {
+      margin: 2px 0 0;
+      font-size: 11.5px;
+      line-height: 1.4;
+      color: rgba(255, 255, 255, 0.52);
+    }
+
+    /* Electric Blue Kinetic Ribbon (v4 Signature) */
+    .ribbon {
+      background: var(--blue);
+      color: #ffffff;
+      padding: 13px 0;
+      overflow: hidden;
+      border-top: 1px solid rgba(255, 255, 255, 0.16);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.16);
+    }
+
+    .ribbon-track {
+      display: flex;
+      width: max-content;
+      gap: 28px;
+      animation: ticker 30s linear infinite;
+      font-family: var(--font-mono);
+      font-size: 12.5px;
+      font-weight: 500;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+
+    @keyframes ticker {
+      from { transform: translateX(0); }
+      to { transform: translateX(-50%); }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .ribbon-track {
+        animation: none;
+      }
+    }
+
+    .ribbon-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 28px;
+      white-space: nowrap;
+    }
+
+    .ribbon-sep {
+      width: 5px;
+      height: 5px;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.55);
+    }
+
+    /* Shared Section Styles */
+    .section {
+      padding: 68px 0;
+    }
+
+    @media (min-width: 1024px) {
+      .section {
+        padding: 92px 0;
+      }
+    }
+
+    .section-sand {
+      background: var(--sand);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .kicker {
+      display: inline-block;
+      font-family: var(--font-mono);
+      font-size: 12px;
+      font-weight: 500;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--blue);
+      margin-bottom: 10px;
+    }
+
+    .sec-title {
+      font-family: var(--font-display);
+      font-weight: 800;
+      font-size: clamp(28px, 3.3vw, 42px);
+      line-height: 1.08;
+      letter-spacing: -0.03em;
+      margin: 0 0 12px;
+      text-wrap: balance;
+    }
+
+    .sec-sub {
+      font-size: 17px;
+      line-height: 1.55;
+      color: var(--ink-soft);
+      margin: 0;
+      max-width: 58ch;
+      text-wrap: pretty;
+    }
+
+    /* Section 2: How It Works + Editorial Action Photo */
+    .how-intro {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 24px;
+      align-items: center;
+      margin-bottom: 34px;
+    }
+
+    @media (min-width: 900px) {
+      .how-intro {
+        grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr);
+        gap: 44px;
+      }
+    }
+
+    .how-photo-card {
+      position: relative;
+      border-radius: 24px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow-card);
+      aspect-ratio: 16 / 9;
+      background: var(--sand-dark);
+    }
+
+    .how-photo-card img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .photo-pill {
+      position: absolute;
+      left: 14px;
+      bottom: 14px;
+      padding: 6px 12px;
+      border-radius: 99px;
+      background: rgba(12, 25, 46, 0.82);
+      backdrop-filter: blur(8px);
+      color: #ffffff;
+      font-family: var(--font-mono);
+      font-size: 11px;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+    }
+
+    .steps-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 18px;
+    }
+
+    @media (min-width: 768px) {
+      .steps-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 22px;
+      }
+    }
+
+    .step-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 22px;
+      padding: 26px 24px;
+      box-shadow: var(--shadow-card);
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .step-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .step-icon {
+      width: 46px;
+      height: 46px;
+      border-radius: 13px;
+      background: var(--blue-soft);
+      color: var(--blue);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .step-num {
+      font-family: var(--font-mono);
+      font-size: 13px;
+      color: var(--ink-muted);
+    }
+
+    .step-card h3 {
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: 20px;
+      margin: 0;
+      letter-spacing: -0.02em;
+    }
+
+    .step-card p {
+      margin: 0;
+      font-size: 15.5px;
+      color: var(--ink-soft);
+      line-height: 1.55;
+    }
+
+    /* Section 3: Built for Athletes and Trainers Alike (with Themed Editorial Photos) */
+    .roles-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 22px;
+      margin-top: 34px;
+    }
+
+    @media (min-width: 900px) {
+      .roles-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 26px;
+      }
+    }
+
+    .audience-card {
+      border-radius: 26px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .audience-athlete {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow-card);
+    }
+
+    .audience-trainer {
+      background: var(--navy);
+      border: 1px solid #1e355b;
+      color: #ffffff;
+      box-shadow: 0 24px 56px rgba(12, 25, 46, 0.24);
+    }
+
+    .audience-media {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      overflow: hidden;
+      background: var(--sand-dark);
+    }
+
+    .audience-media img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 22%;
+      display: block;
+    }
+
+    .audience-body {
+      padding: 28px 24px 30px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      flex: 1;
+      gap: 24px;
+    }
+
+    @media (min-width: 768px) {
+      .audience-body {
+        padding: 32px 32px 34px;
+      }
+    }
+
+    .audience-tag {
+      display: inline-block;
+      font-family: var(--font-mono);
+      font-size: 12px;
+      font-weight: 500;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      padding: 5px 11px;
+      border-radius: 99px;
+      margin-bottom: 12px;
+    }
+
+    .audience-athlete .audience-tag {
+      background: var(--blue-soft);
+      color: var(--blue);
+    }
+
+    .audience-trainer .audience-tag {
+      background: rgba(27, 124, 246, 0.22);
+      color: #8cc1ff;
+    }
+
+    .audience-card h3 {
+      font-family: var(--font-display);
+      font-weight: 800;
+      font-size: clamp(23px, 2.3vw, 29px);
+      line-height: 1.15;
+      letter-spacing: -0.025em;
+      margin: 0 0 10px;
+    }
+
+    .audience-desc {
+      margin: 0 0 20px;
+      font-size: 15.5px;
+      line-height: 1.55;
+      color: var(--ink-soft);
+    }
+
+    .audience-trainer .audience-desc {
+      color: rgba(255, 255, 255, 0.78);
+    }
+
+    .audience-list {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      display: grid;
+      gap: 11px;
+    }
+
+    .audience-list li {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      font-size: 15px;
+      line-height: 1.45;
+    }
+
+    .audience-athlete .list-ic { color: var(--blue); margin-top: 2px; flex-shrink: 0; }
+    .audience-trainer .list-ic { color: #70b2ff; margin-top: 2px; flex-shrink: 0; }
+
+    .audience-cta {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 50px;
+      padding: 12px 22px;
+      border-radius: 13px;
+      border: 0;
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: 15.5px;
+      cursor: pointer;
+      width: 100%;
+      transition: transform 0.15s ease, background 0.16s ease;
+    }
+
+    @media (min-width: 560px) {
+      .audience-cta {
+        width: auto;
+        align-self: flex-start;
+      }
+    }
+
+    .cta-blue { background: var(--blue); color: #ffffff; }
+    .cta-blue:hover { background: var(--blue-hover); transform: translateY(-1px); }
+    .cta-white { background: #ffffff; color: var(--navy); }
+    .cta-white:hover { background: #eef4ff; transform: translateY(-1px); }
+
+    /* Section 4: Stop Hunting Trainers (THE FEELFY WAY FIRST ON THE LEFT!) */
+    .vs-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin: 26px 0 24px;
+    }
+
+    .vs-tab {
+      min-height: 44px;
+      padding: 10px 18px;
+      border-radius: 99px;
+      border: 1px solid var(--border-strong);
+      background: var(--surface);
+      color: var(--ink-soft);
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: 14px;
+      cursor: pointer;
+      transition: background 0.16s ease, color 0.16s ease, border-color 0.16s ease;
+    }
+
+    .vs-tab[aria-selected="true"] {
+      background: var(--navy);
+      border-color: var(--navy);
+      color: #ffffff;
+    }
+
+    .vs-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 18px;
+    }
+
+    @media (min-width: 820px) {
+      .vs-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 22px;
+      }
+    }
+
+    .vs-panel {
+      border-radius: 24px;
+      padding: 28px 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+
+    @media (min-width: 768px) {
+      .vs-panel {
+        padding: 34px 30px;
+      }
+    }
+
+    .vs-new {
+      background: var(--blue);
+      color: #ffffff;
+      box-shadow: 0 24px 56px rgba(27, 124, 246, 0.24);
+      background-image: repeating-linear-gradient(135deg, rgba(255, 255, 255, 0.055) 0 2px, transparent 2px 14px);
+    }
+
+    .vs-old {
+      background: var(--surface);
+      border: 1px solid var(--border);
+    }
+
+    .vs-badge {
+      display: inline-flex;
+      align-self: flex-start;
+      padding: 5px 12px;
+      border-radius: 99px;
+      font-family: var(--font-mono);
+      font-size: 11.5px;
+      font-weight: 500;
+      letter-spacing: 0.07em;
+      text-transform: uppercase;
+    }
+
+    .vs-new .vs-badge {
+      background: rgba(255, 255, 255, 0.2);
+      color: #ffffff;
+    }
+
+    .vs-old .vs-badge {
+      background: #f2eaea;
+      color: #964141;
+    }
+
+    .vs-panel h3 {
+      font-family: var(--font-display);
+      font-weight: 800;
+      font-size: 24px;
+      line-height: 1.18;
+      letter-spacing: -0.025em;
+      margin: 0;
+    }
+
+    .vs-list {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      display: grid;
+      gap: 13px;
+    }
+
+    .vs-list li {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      font-size: 15.5px;
+      line-height: 1.45;
+    }
+
+    .vs-old .vs-list li {
+      color: var(--ink-soft);
+    }
+
+    .vs-mark {
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 12px;
+      font-weight: 800;
+      flex-shrink: 0;
+      margin-top: 1px;
+    }
+
+    .vs-new .vs-mark {
+      background: #ffffff;
+      color: var(--blue);
+    }
+
+    .vs-old .vs-mark {
+      background: #f3eaea;
+      color: #9b4343;
+    }
+
+    /* Section 5: Reserve Your Early Access Spot (v4 Boarding Pass) */
+    .pass-wrap {
+      border-radius: 30px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      box-shadow: 0 22px 60px rgba(12, 25, 46, 0.09);
+      overflow: hidden;
+      display: grid;
+      grid-template-columns: 1fr;
+      scroll-margin-top: 84px;
+    }
+
+    @media (min-width: 920px) {
+      .pass-wrap {
+        grid-template-columns: minmax(0, 0.92fr) minmax(0, 1.08fr);
+      }
+    }
+
+    .pass-stub {
+      background: var(--navy);
+      color: #ffffff;
+      padding: 32px 24px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 24px;
+      background-image: radial-gradient(420px 320px at 85% 15%, rgba(27, 124, 246, 0.34), transparent 70%);
+    }
+
+    @media (min-width: 768px) {
+      .pass-stub {
+        padding: 42px 38px;
+      }
+    }
+
+    @media (min-width: 920px) {
+      .pass-stub {
+        border-right: 2px dashed rgba(255, 255, 255, 0.18);
+      }
+    }
+
+    .pass-code {
+      display: inline-flex;
+      align-self: flex-start;
+      padding: 5px 12px;
+      border-radius: 8px;
+      background: rgba(27, 124, 246, 0.25);
+      border: 1px solid rgba(88, 162, 255, 0.36);
+      color: #8cc1ff;
+      font-family: var(--font-mono);
+      font-size: 12px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+
+    .pass-stub h2 {
+      font-family: var(--font-display);
+      font-weight: 800;
+      font-size: clamp(28px, 3.2vw, 38px);
+      line-height: 1.08;
+      letter-spacing: -0.03em;
+      margin: 14px 0 12px;
+    }
+
+    .pass-stub p {
+      margin: 0;
+      font-size: 16px;
+      line-height: 1.55;
+      color: rgba(255, 255, 255, 0.8);
+    }
+
+    .pass-stores {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 10px;
+    }
+
+    .pass-store {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 4px;
+      padding: 12px 10px;
+      border-radius: 13px;
+      border: 1px dashed rgba(255, 255, 255, 0.25);
+      background: rgba(255, 255, 255, 0.05);
+      text-align: center;
+    }
+
+    .pass-store strong {
+      font-family: var(--font-display);
+      font-size: 14.5px;
+    }
+
+    .pass-store span {
+      font-family: var(--font-mono);
+      font-size: 10.5px;
+      color: rgba(255, 255, 255, 0.78);
+      background: rgba(255, 255, 255, 0.12);
+      padding: 2px 8px;
+      border-radius: 6px;
+    }
+
+    .pass-form-col {
+      padding: 28px 22px;
+      background: var(--bg);
+    }
+
+    @media (min-width: 768px) {
+      .pass-form-col {
+        padding: 42px 40px;
+      }
+    }
+
+    .role-head {
+      display: grid;
+      gap: 8px;
+      margin-bottom: 14px;
+    }
+
+    .role-head-lbl {
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: 14px;
+    }
+
+    .role-bar {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 5px;
+      padding: 4px;
+      background: var(--sand-dark);
+      border-radius: 13px;
+    }
+
+    .role-opt {
+      min-height: 44px;
+      padding: 8px 10px;
+      border: 0;
+      border-radius: 10px;
+      background: transparent;
+      color: var(--ink-soft);
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: 14px;
+      cursor: pointer;
+      transition: background 0.16s ease, color 0.16s ease, box-shadow 0.16s ease;
+    }
+
+    .role-opt[aria-pressed="true"] {
+      background: var(--surface);
+      color: var(--blue);
+      box-shadow: 0 2px 6px rgba(12, 25, 46, 0.08);
+    }
+
+    .f-grid {
+      display: grid;
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+
+    .f-row {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 10px;
+    }
+
+    @media (min-width: 500px) {
+      .f-row {
+        grid-template-columns: 1fr 1fr;
+      }
+    }
+
+    .f-input {
+      width: 100%;
+      min-width: 0;
+      min-height: 50px;
+      padding: 12px 16px;
+      font-size: 16px;
+      color: var(--ink);
+      background: var(--surface);
+      border: 1px solid #d7d4cb;
+      border-radius: 12px;
+      outline: none;
+      transition: border-color 0.15s ease, box-shadow 0.15s ease;
+    }
+
+    .f-input::placeholder {
+      color: #8f8e88;
+    }
+
+    .f-input:focus {
+      border-color: var(--blue);
+      box-shadow: 0 0 0 3px rgba(27, 124, 246, 0.16);
+    }
+
+    .f-input[aria-invalid="true"] {
+      border-color: var(--red);
+      box-shadow: 0 0 0 3px rgba(201, 52, 52, 0.14);
+    }
+
+    .f-submit {
+      width: 100%;
+      min-height: 52px;
+      padding: 12px 24px;
+      border: 0;
+      border-radius: 12px;
+      background: var(--blue);
+      color: #ffffff;
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: 16px;
+      cursor: pointer;
+      transition: background 0.16s ease, transform 0.15s ease;
+    }
+
+    .f-submit:hover:not(:disabled) {
+      background: var(--blue-hover);
+      transform: translateY(-1px);
+    }
+
+    .f-submit:disabled {
+      opacity: 0.72;
+      cursor: not-allowed;
+    }
+
+    .f-err {
+      margin: 10px 0 0;
+      padding: 10px 12px;
+      border-radius: 10px;
+      background: var(--red-soft);
+      border: 1px solid rgba(201, 52, 52, 0.25);
+      color: var(--red);
+      font-size: 14px;
+      font-weight: 600;
+      display: none;
+    }
+
+    .f-err.is-visible {
+      display: block;
+    }
+
+    .f-note {
+      margin: 10px 0 0;
+      font-size: 13px;
+      color: var(--ink-muted);
+    }
+
+    .f-note a {
+      text-decoration: underline;
+      text-underline-offset: 2px;
+    }
+
+    .f-success {
+      display: none;
+      padding: 8px 0;
+    }
+
+    .f-success.is-visible {
+      display: block;
+    }
+
+    .f-ok-icon {
+      width: 48px;
+      height: 48px;
+      border-radius: 14px;
+      background: var(--green-soft);
+      color: var(--green);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 14px;
+    }
+
+    .f-success h3 {
+      font-family: var(--font-display);
+      font-weight: 800;
+      font-size: 22px;
+      margin: 0 0 6px;
+    }
+
+    .f-success p {
+      margin: 0 0 16px;
+      color: var(--ink-soft);
+    }
+
+    .f-reset {
+      min-height: 44px;
+      padding: 8px 14px;
+      border-radius: 10px;
+      border: 1px solid var(--border-strong);
+      background: var(--surface);
+      color: var(--ink);
+      font-family: var(--font-display);
+      font-weight: 600;
+      font-size: 14px;
+      cursor: pointer;
+    }
+
+    /* Section 6: FAQ */
+    .faq-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 24px;
+      align-items: start;
+    }
+
+    @media (min-width: 960px) {
+      .faq-grid {
+        grid-template-columns: minmax(260px, 360px) minmax(0, 1fr);
+        gap: 48px;
+      }
+      .faq-left {
+        position: sticky;
+        top: 96px;
+      }
+    }
+
+    .faq-help {
+      margin: 0 0 20px;
+      font-size: 15.5px;
+      color: var(--ink-soft);
+      line-height: 1.55;
+    }
+
+    .faq-switch {
+      display: inline-grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 4px;
+      padding: 4px;
+      border-radius: 14px;
+      background: var(--sand-dark);
+      width: 100%;
+      max-width: 360px;
+    }
+
+    .faq-tab {
+      min-height: 44px;
+      padding: 9px 16px;
+      border: 0;
+      border-radius: 10px;
+      background: transparent;
+      color: var(--ink-soft);
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: 14.5px;
+      cursor: pointer;
+    }
+
+    .faq-tab[aria-selected="true"] {
+      background: var(--surface);
+      color: var(--blue);
+      box-shadow: 0 2px 6px rgba(12, 25, 46, 0.08);
+    }
+
+    .faq-cards {
+      display: grid;
+      gap: 12px;
+      min-width: 0;
+    }
+
+    .faq-row {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      overflow: hidden;
+    }
+
+    .faq-q {
+      width: 100%;
+      min-height: 58px;
+      padding: 16px 20px;
+      border: 0;
+      background: transparent;
+      color: var(--ink);
+      text-align: left;
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: 16px;
+      line-height: 1.35;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      cursor: pointer;
+    }
+
+    .faq-ic {
+      width: 28px;
+      height: 28px;
+      border-radius: 8px;
+      background: var(--sand);
+      color: var(--ink);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      transition: transform 0.2s ease, background 0.2s ease, color 0.2s ease;
+    }
+
+    .faq-q[aria-expanded="true"] .faq-ic {
+      transform: rotate(45deg);
+      background: var(--blue-soft);
+      color: var(--blue);
+    }
+
+    .faq-a {
+      display: none;
+      padding: 0 20px 18px;
+      color: var(--ink-soft);
+      font-size: 15px;
+      line-height: 1.6;
+    }
+
+    .faq-a.is-open {
+      display: block;
+    }
+
+    /* Footer */
+    .site-footer {
+      border-top: 1px solid var(--border);
+      padding: 28px 0 38px;
+      color: var(--ink-muted);
+      font-size: 14.5px;
+    }
+
+    .footer-row {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      align-items: flex-start;
+      justify-content: space-between;
+    }
+
+    @media (min-width: 768px) {
+      .footer-row {
+        flex-direction: row;
+        align-items: center;
+      }
+
+      #footer-copy {
+        order: -1;
+      }
+    }
+
+    .footer-nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px 18px;
+      align-items: center;
+    }
+
+    .footer-nav a {
+      display: inline-flex;
+      align-items: center;
+      min-height: 44px;
+      color: var(--ink-soft);
+      font-weight: 600;
+      transition: color 0.15s ease;
+    }
+
+    .footer-nav a:hover {
+      color: var(--blue);
+    }
+
+    .footer-nav a.footer-social {
+      gap: 6px;
+    }
+
+    .footer-nav a.footer-social svg {
+      width: 18px;
+      height: 18px;
+      flex-shrink: 0;
+    }
+
+    @media (max-width: 479px) {
+      .site-footer {
+        padding: 18px 0 22px;
+      }
+
+      .footer-row {
+        gap: 10px;
+      }
+
+      .footer-nav {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 0;
+      }
+
+      .footer-nav a {
+        min-height: 40px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="site-nav">
+    <div class="container nav-inner">
+      <a href="#top" class="brand-badge" aria-label="Feelfy home">
+        <img src="uploads/darkimage.png" alt="Feelfy">
+      </a>
+
+      <nav class="nav-center" aria-label="Primary">
+        <a href="#how-it-works" data-t="navHow">Kaip veikia</a>
+        <a href="#for-who" data-t="navForWho">Sportininkams ir treneriams</a>
+        <a href="#why-feelfy" data-t="navCompare">Kodėl Feelfy</a>
+        <a href="#faq" data-t="navFaq">DUK</a>
+      </nav>
+
+      <div class="nav-right">
+        <a href="#join" class="nav-btn" id="nav-join-btn" data-t="navCta">Ankstyva prieiga</a>
+        <div class="lang-box lang-box-desktop" role="group" aria-label="Language switcher">
+          <button type="button" class="lang-btn" data-lang="lt" aria-pressed="true">LT</button>
+          <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+        <button type="button" class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="mobile-menu" aria-label="Menu">
+          <svg class="ic-open" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+          <svg class="ic-close" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <nav class="mobile-menu" id="mobile-menu" aria-label="Mobile navigation">
+      <div class="container mobile-menu-links">
+        <a href="#how-it-works"><span data-t="navHow">Kaip veikia</span><span class="mobile-menu-arrow" aria-hidden="true">→</span></a>
+        <a href="#for-who"><span data-t="navForWho">Sportininkams ir treneriams</span><span class="mobile-menu-arrow" aria-hidden="true">→</span></a>
+        <a href="#why-feelfy"><span data-t="navCompare">Kodėl Feelfy</span><span class="mobile-menu-arrow" aria-hidden="true">→</span></a>
+        <a href="#faq"><span data-t="navFaq">DUK</span><span class="mobile-menu-arrow" aria-hidden="true">→</span></a>
+        <div class="mobile-menu-lang">
+          <span class="mobile-menu-lang-lbl" data-t="langLabel">Kalba</span>
+          <div class="lang-box" role="group" aria-label="Language switcher">
+            <button type="button" class="lang-btn" data-lang="lt" aria-pressed="true">LT</button>
+            <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+          </div>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main id="top">
+    <!-- Dark Navy Athletic Hero (v4 Dark Canvas + v2 Copy + Rotating 3D Phone Ring with Floating Side Tags) -->
+    <section class="dark-hero">
+      <div class="container hero-split">
+        <div class="hero-left">
+          <div class="hero-tag">
+            <span class="hero-tag-dot" aria-hidden="true"></span>
+            <span data-t="heroTag">ANKSTYVA PRIEIGA · VISOJE LIETUVOJE</span>
+          </div>
+
+          <h1>
+            <span data-t="h1Lead">Rask ir rezervuok</span>
+            <span class="hl" data-t="h1Highlight">savo sporto trenerį.</span>
+          </h1>
+
+          <p class="hero-desc" data-t="heroDesc">Vienoje programėlėje atrask savo sporto trenerį: rinkis pagal sporto šaką ir miestą, matyk skaidrias kainas, laisvą laiką iš realaus tvarkaraščio ir rezervuok telefone.</p>
+
+          <ul class="hero-checks" id="hero-checks"></ul>
+
+          <div class="hero-cta-row">
+            <button type="button" class="hero-btn hero-btn-blue" id="hero-primary-btn" data-t="heroCta">Gauti ankstyvą prieigą</button>
+            <a href="#how-it-works" class="hero-btn hero-btn-ghost" data-t="heroSecondary">Kaip veikia</a>
+          </div>
+        </div>
+
+        <!-- Rotating 3D Phone Ring with Side Tags & Active Screen Caption -->
+        <div class="ring-panel" id="ring-panel">
+          <div class="ring-top">
+            <span class="ring-kicker" data-t="previewLabel">Programėlės vaizdas</span>
+            <div class="mode-switch" role="group" aria-label="App preview mode">
+              <button type="button" class="mode-btn" data-mode="athlete" aria-pressed="true" data-t="modeAthlete">Sportininkas</button>
+              <button type="button" class="mode-btn" data-mode="trainer" aria-pressed="false" data-t="modeTrainer">Treneris</button>
+            </div>
+          </div>
+
+          <div class="ring-stage" id="ring-stage" tabindex="0" aria-label="Interactive rotating app preview">
+            <div class="side-tag side-tag-top" id="side-tag-top">
+              <span class="side-tag-ic" id="side-tag-top-ic" aria-hidden="true">✓</span>
+              <span id="side-tag-top-txt">Verified badge</span>
+            </div>
+
+            <button type="button" class="ring-nav ring-prev" id="prev-btn" aria-label="Previous screen">‹</button>
+            <div class="ring-persp">
+              <div class="phone-tilt" id="phone-tilt">
+                <div class="phone-ring" id="phone-ring"></div>
+              </div>
+            </div>
+            <button type="button" class="ring-nav ring-next" id="next-btn" aria-label="Next screen">›</button>
+
+            <div class="side-tag side-tag-bottom" id="side-tag-bot">
+              <span class="side-tag-ic" id="side-tag-bot-ic" aria-hidden="true">€</span>
+              <span id="side-tag-bot-txt">Transparent prices</span>
+            </div>
+          </div>
+
+          <div class="ring-caption">
+            <div class="ring-step-row">
+              <span class="ring-step-badge" id="ring-step-badge">1/6</span>
+              <h2 class="ring-title" id="ring-title">Trainer search</h2>
+            </div>
+            <p class="ring-desc" id="ring-desc">Filter by sport, city and session type, with clear prices.</p>
+            <div class="ring-dots" id="ring-dots" role="tablist" aria-label="Select app screen"></div>
+            <p class="ring-disclaimer" data-t="previewDisclaimer">Ekrano vaizdai yra peržiūra — galutinė programėlė gali skirtis.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Electric Blue Kinetic Ribbon -->
+    <div class="ribbon" aria-hidden="true">
+      <div class="ribbon-track" id="ribbon-track"></div>
+    </div>
+
+    <!-- Section 2: HOW IT WORKS (v2 3-Step Flow + Themed Editorial Action Photo) -->
+    <section class="section section-sand" id="how-it-works">
+      <div class="container">
+        <div class="how-intro">
+          <div>
+            <span class="kicker" data-t="howKicker">KAIP VEIKIA</span>
+            <h2 class="sec-title" data-t="howTitle">Nuo paieškos iki rezervuotos treniruotės per tris žingsnius</h2>
+            <p class="sec-sub" data-t="howSub">Jokių ilgų susirašinėjimų ar spėliojimo dėl laisvų laikų — viskas nuo trenerio paieškos iki apmokėjimo vyksta vienoje vietoje.</p>
+          </div>
+          <div class="how-photo-card">
+            <img src="uploads/v5-training-action.jpg" alt="Outdoor personal training session">
+            <span class="photo-pill" data-t="howPhotoTag">Visoje Lietuvoje · Visos sporto šakos</span>
+          </div>
+        </div>
+
+        <div class="steps-grid">
+          <article class="step-card">
+            <div class="step-top">
+              <span class="step-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+              </span>
+              <span class="step-num">01</span>
+            </div>
+            <h3 data-t="step1Title">Pasirink sportą ir trenerį</h3>
+            <p data-t="step1Desc">Filtruok trenerius pagal sporto šaką, miestą ir individualias ar grupines treniruotes arba rask juos žemėlapyje.</p>
+          </article>
+
+          <article class="step-card">
+            <div class="step-top">
+              <span class="step-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+              </span>
+              <span class="step-num">02</span>
+            </div>
+            <h3 data-t="step2Title">Išsirink laisvą laiką</h3>
+            <p data-t="step2Desc">Matyk realų trenerio kalendorių, sesijos trukmę ir iškart rezervuok abiem patogų laiką.</p>
+          </article>
+
+          <article class="step-card">
+            <div class="step-top">
+              <span class="step-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="20" height="14" rx="2"/><line x1="2" y1="10" x2="22" y2="10"/></svg>
+              </span>
+              <span class="step-num">03</span>
+            </div>
+            <h3 data-t="step3Title">Rezervuok ir apmokėk telefone</h3>
+            <p data-t="step3Desc">Patvirtink treniruotę saugiu apmokėjimu programėlėje, stebėk užsakymo būseną ir bendrauk su treneriu.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 3: Built for Athletes and Trainers Alike (v2 Split Cards + Custom Athlete & Trainer Photos) -->
+    <section class="section" id="for-who">
+      <div class="container">
+        <span class="kicker" data-t="whoKicker">DVIPUSĖ PLATFORMA</span>
+        <h2 class="sec-title" data-t="whoTitle">Sukurta tiek sportininkams, tiek treneriams</h2>
+        <p class="sec-sub" data-t="whoSub">Ieškai kitos treniruotės ar nori patogiai valdyti savo klientų srautą — Feelfy sutvarko kiekvieną žingsnį.</p>
+
+        <div class="roles-grid">
+          <article class="audience-card audience-athlete">
+            <div class="audience-media">
+              <img src="uploads/v5-athlete.jpg" alt="Athlete preparing for a training session">
+            </div>
+            <div class="audience-body">
+              <div>
+                <span class="audience-tag" data-t="athTag">SPORTININKAMS</span>
+                <h3 data-t="athTitle">Treniruokis tikslingai su tinkamu treneriu</h3>
+                <p class="audience-desc" data-t="athDesc">Atrask patikimus vietinius specialistus bet kurioje sporto šakoje visoje Lietuvoje ir rezervuok tau patogiu laiku.</p>
+                <ul class="audience-list" id="ath-list"></ul>
+              </div>
+              <button type="button" class="audience-cta cta-blue" id="join-client-btn" data-t="athCta">Registruotis kaip klientas</button>
+            </div>
+          </article>
+
+          <article class="audience-card audience-trainer">
+            <div class="audience-media">
+              <img src="uploads/v5-trainer-pilates.jpg" alt="Female Pilates trainer coaching a group of women" style="object-position: center 40%;">
+            </div>
+            <div class="audience-body">
+              <div>
+                <span class="audience-tag" data-t="trnTag">TRENERIAMS</span>
+                <h3 data-t="trnTitle">Susitelk į treniravimą, ne administravimą</h3>
+                <p class="audience-desc" data-t="trnDesc">Būk matomas motyvuotiems vietiniams klientams ir valdyk grafiką bei pajamas vienoje programėlėje.</p>
+                <ul class="audience-list" id="trn-list"></ul>
+              </div>
+              <button type="button" class="audience-cta cta-white" id="join-trainer-btn" data-t="trnCta">Registruotis kaip treneris</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 4: Stop Hunting Trainers (THE FEELFY WAY FIRST ON THE LEFT!) -->
+    <section class="section section-sand" id="why-feelfy">
+      <div class="container">
+        <span class="kicker" data-t="vsKicker">PALYGINIMAS</span>
+        <h2 class="sec-title" data-t="vsTitle">Nebereikia ieškoti trenerių per dešimtis grupių ir puslapių</h2>
+        <p class="sec-sub" data-t="vsSub">Pasirink, kaip žmonės dažniausiai ieško trenerių ar valdo klientus šiandien, ir palygink tiesiogiai su Feelfy.</p>
+
+        <div class="vs-tabs" role="tablist" aria-label="Compare Feelfy against">
+          <button type="button" class="vs-tab" role="tab" data-vs="social" aria-selected="true" data-t="vsTabSocial">vs. Facebook / Instagram</button>
+          <button type="button" class="vs-tab" role="tab" data-vs="web" aria-selected="false" data-t="vsTabWeb">vs. Google / Paieška internete</button>
+          <button type="button" class="vs-tab" role="tab" data-vs="other" aria-selected="false" data-t="vsTabOther">vs. Skelbimai ir klubai</button>
+        </div>
+
+        <div class="vs-grid">
+          <!-- LEFT / FIRST: THE FEELFY WAY -->
+          <article class="vs-panel vs-new">
+            <span class="vs-badge" data-t="vsNewBadge">SU FEELFY</span>
+            <h3 data-t="vsNewTitle">Sukurta būtent sporto treniruotėms</h3>
+            <ul class="vs-list" id="vs-new-list"></ul>
+          </article>
+
+          <!-- RIGHT / SECOND: OLD WAY -->
+          <article class="vs-panel vs-old">
+            <span class="vs-badge" id="vs-old-badge">SOCIAL MEDIA</span>
+            <h3 id="vs-old-title">Facebook &amp; Instagram</h3>
+            <ul class="vs-list" id="vs-old-list"></ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 5: Reserve Your Early Access Spot (v4 Boarding Pass) -->
+    <section class="section" id="join">
+      <div class="container">
+        <div class="pass-wrap" id="waitlist">
+          <div class="pass-stub">
+            <div>
+              <span class="pass-code" id="pass-code">CLIENT + TRAINER PASS · LT 2026</span>
+              <h2 data-t="passTitle">Rezervuok vietą ankstyvai prieigai</h2>
+              <p data-t="passDesc">Būk pirmas, kai Feelfy startuos visoje Lietuvoje iOS ir Android parduotuvėse. Trūksta sporto šakos? Treneriai gali paprašyti ir ją pridėsime.</p>
+            </div>
+
+            <div class="pass-stores" aria-label="Upcoming mobile platforms">
+              <div class="pass-store">
+                <strong>App Store</strong>
+                <span data-t="comingSoon">netrukus</span>
+              </div>
+              <div class="pass-store">
+                <strong>Google Play</strong>
+                <span data-t="comingSoon">netrukus</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="pass-form-col">
+            <form id="waitlist-form" novalidate>
+              <div class="role-head">
+                <span class="role-head-lbl" data-t="regLabel">Registruojuosi kaip</span>
+                <div class="role-bar" role="group" aria-label="Signing up as">
+                  <button type="button" class="role-opt" data-role="client" aria-pressed="false" data-t="roleClient">Klientas</button>
+                  <button type="button" class="role-opt" data-role="trainer" aria-pressed="false" data-t="roleTrainer">Treneris</button>
+                  <button type="button" class="role-opt" data-role="both" aria-pressed="true" data-t="roleBoth">Abu</button>
+                </div>
+              </div>
+
+              <div class="f-grid">
+                <input
+                  type="email"
+                  id="email-input"
+                  name="email"
+                  autocomplete="email"
+                  maxlength="254"
+                  class="f-input"
+                  placeholder="name@example.com"
+                  aria-label="Email address"
+                  aria-invalid="false"
+                  aria-describedby="form-error"
+                >
+                <div class="f-row">
+                  <input
+                    type="text"
+                    id="name-input"
+                    name="name"
+                    autocomplete="name"
+                    maxlength="100"
+                    class="f-input"
+                    placeholder="Name (optional)"
+                    aria-label="Name (optional)"
+                  >
+                  <input
+                    type="text"
+                    id="city-input"
+                    name="city"
+                    autocomplete="address-level2"
+                    maxlength="100"
+                    class="f-input"
+                    placeholder="City (optional)"
+                    aria-label="City (optional)"
+                  >
+                </div>
+              </div>
+
+              <button type="submit" class="f-submit" id="submit-btn" data-t="submitLabel">Gauti ankstyvą prieigą</button>
+              <p class="f-err" id="form-error" role="alert" aria-live="polite"></p>
+              <p class="f-note" data-t="consentText">Gauk ankstyvą prieigą ir pirmas sužinok apie Feelfy startą. Jokio brukalo.</p>
+              <p class="f-note"><span data-t="formPrivacyPre">Registruodamasis sutinki su mūsų </span><a id="form-privacy-link" href="/privacy#lt" data-t="privacyLabel">Privatumo politika</a>.</p>
+            </form>
+
+            <div class="f-success" id="waitlist-success" aria-live="polite">
+              <div class="f-ok-icon" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+              </div>
+              <h3 data-t="successTitle">Tu jau ankstyvos prieigos sąraše!</h3>
+              <p data-t="successDesc">Pranešime tau iškart, kai tik Feelfy startuos visoje Lietuvoje.</p>
+              <button type="button" class="f-reset" id="reset-form-btn" data-t="resetBtn">Pridėti kitą el. paštą</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 6: FAQ -->
+    <section class="section section-sand" id="faq">
+      <div class="container">
+        <div class="faq-grid">
+          <div class="faq-left">
+            <span class="kicker" data-t="faqKicker">DUK</span>
+            <h2 class="sec-title" data-t="faqTitle">Dažniausi klausimai</h2>
+            <p class="faq-help" data-t="faqHelp">Pasirink klausimus klientams arba treneriams. Turi kitą klausimą? Parašyk support@feelfy.app.</p>
+
+            <div class="faq-switch" role="tablist" aria-label="FAQ perspective">
+              <button type="button" class="faq-tab" role="tab" data-faq-tab="client" aria-selected="true" data-t="faqTabClient">Klientams</button>
+              <button type="button" class="faq-tab" role="tab" data-faq-tab="trainer" aria-selected="false" data-t="faqTabTrainer">Treneriams</button>
+            </div>
+          </div>
+
+          <div class="faq-cards" id="faq-cards"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-row">
+      <div class="footer-nav">
+        <a class="footer-social" href="https://www.instagram.com/feelfy.app?stkn=MnN1MzN1b2h1Mjk0" target="_blank" rel="noopener noreferrer" aria-label="Instagram" title="Instagram"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="0.8" fill="currentColor" stroke="none"/></svg><span>Instagram</span></a>
+        <a class="footer-social" href="https://www.tiktok.com/@feelfy.app?_r=1&amp;_t=ZN-99nyriHXMve" target="_blank" rel="noopener noreferrer" aria-label="TikTok" title="TikTok"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.6 3c.3 2.2 1.6 3.7 3.9 3.9v3.1c-1.4.1-2.7-.3-3.9-1v6.1c0 3.5-2.6 5.9-5.8 5.9-3.1 0-5.6-2.4-5.6-5.6 0-3.4 2.9-6 6.5-5.5v3.2c-1.6-.4-3.2.6-3.2 2.3 0 1.3 1 2.4 2.4 2.4 1.5 0 2.5-1.1 2.5-2.7V3h3.2z"/></svg><span>TikTok</span></a>
+        <a href="/privacy#lt" id="privacy-link" data-t="privacyLabel">Privatumo politika</a>
+        <a href="mailto:support@feelfy.app">support@feelfy.app</a>
+      </div>
+      <div id="footer-copy">© 2026 Feelfy, MB · Vilnius, Lithuania · Agis</div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      'use strict';
+
+      var SUPABASE_URL = 'https://kskjnigieybpzmvakblm.supabase.co/rest/v1/waitlist';
+      var SUPABASE_KEY = 'sb_publishable_2TivNVD_pofT1OgL77nXBQ_QpPsvmXj';
+
+      var CHECK_SVG = '<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>';
+
+      var SCREENS = {
+        athlete: [
+          {
+            src: 'uploads/athlete-profile.jpg',
+            title: { en: 'Trainer profile', lt: 'Trenerio profilis' },
+            desc: { en: 'Check qualifications, specializations, reviews and book directly.', lt: 'Matyk kvalifikaciją, specializacijas, atsiliepimus ir registruokis.' },
+            tags: {
+              top: { ic: '✓', en: 'Certificates on profile', lt: 'Sertifikatai profilyje' },
+              bottom: { ic: '★', en: 'Reviews after real sessions', lt: 'Atsiliepimai po įvykusių treniruočių' }
+            }
+          },
+          {
+            src: 'uploads/athlete-search.jpg',
+            title: { en: 'Trainer search', lt: 'Trenerių paieška' },
+            desc: { en: 'Filter by sport, city and session type, with clear prices.', lt: 'Filtruoji pagal sporto šaką, miestą ir treniruotės tipą, kainas matai iš karto.' },
+            tags: {
+              top: { ic: '✓', en: 'Verified badge', lt: 'Patvirtinto trenerio ženklelis' },
+              bottom: { ic: '€', en: 'Transparent prices', lt: 'Skaidrios kainos' }
+            }
+          },
+          {
+            src: 'uploads/athlete-map.jpg',
+            title: { en: 'Trainers on the map', lt: 'Žemėlapis' },
+            desc: { en: 'See on the map where trainers hold their sessions.', lt: 'Matai žemėlapyje, kur treneriai veda treniruotes.' },
+            tags: {
+              top: { ic: '◎', en: 'Training locations', lt: 'Treniruočių vietos' },
+              bottom: { ic: '●', en: 'All of Lithuania', lt: 'Visoje Lietuvoje' }
+            }
+          },
+          {
+            src: 'uploads/athlete-bookings.jpg',
+            title: { en: 'Your bookings', lt: 'Rezervacijos' },
+            desc: { en: 'Keep every upcoming session and status neatly tracked in one tab.', lt: 'Visos tavo būsimos treniruotės ir būsenos vienoje vietoje.' },
+            tags: {
+              top: { ic: '✓', en: 'Live booking status', lt: 'Aiški rezervacijų būsena' },
+              bottom: { ic: '◷', en: 'All sessions tracked', lt: 'Visos sesijos vienoje vietoje' }
+            }
+          },
+          {
+            src: 'uploads/athlete-chat.jpg',
+            title: { en: 'In-app messaging', lt: 'Susirašinėjimas' },
+            desc: { en: 'Sort out workout details with your trainer right inside Feelfy.', lt: 'Susitari dėl detalių su treneriu tiesiog programėlėje.' },
+            tags: {
+              top: { ic: '✦', en: 'Direct trainer chat', lt: 'Tiesioginis pokalbis' },
+              bottom: { ic: '●', en: 'No lost DMs or calls', lt: 'Be pasimetusių žinučių' }
+            }
+          },
+          {
+            src: 'uploads/athlete-calendar.jpg',
+            title: { en: 'Real-time calendar', lt: 'Kalendorius' },
+            desc: { en: "Pick an open time slot straight from your trainer's live schedule.", lt: 'Pasirenki laisvą laiką tiesiai iš realaus trenerio grafiko.' },
+            tags: {
+              top: { ic: '◷', en: 'Live trainer schedule', lt: 'Realus trenerio grafikas' },
+              bottom: { ic: '✓', en: 'Easy session tracking', lt: 'Lengvas sesijų sekimas' }
+            }
+          }
+        ],
+        trainer: [
+          {
+            src: 'uploads/trainer-dashboard.jpg',
+            title: { en: 'Trainer dashboard', lt: 'Trenerio skydelis' },
+            desc: { en: 'Daily overview of sessions, earnings, rating and quick actions.', lt: 'Dienos apžvalga: sesijos, uždarbis, reitingas ir greiti veiksmai.' },
+            tags: {
+              top: { ic: '✓', en: 'Verified coach badge', lt: 'Patvirtinto trenerio ženklelis' },
+              bottom: { ic: '●', en: 'Daily coaching overview', lt: 'Dienos darbų apžvalga' }
+            }
+          },
+          {
+            src: 'uploads/trainer-earnings.jpg',
+            title: { en: 'Earnings & payouts', lt: 'Uždarbis ir išmokos' },
+            desc: { en: 'Available withdrawal balance, monthly chart and transaction log.', lt: 'Išmokoms paruošta suma, mėnesių grafikas ir operacijų istorija.' },
+            tags: {
+              top: { ic: '↗', en: 'Monthly income chart', lt: 'Mėnesio pajamų grafikas' },
+              bottom: { ic: '€', en: 'Balance ready for payout', lt: 'Balansas paruoštas išmokoms' }
+            }
+          },
+          {
+            src: 'uploads/trainer-sessions.jpg',
+            title: { en: 'Sessions', lt: 'Sesijos' },
+            desc: { en: 'Manage new requests, upcoming sessions and client details cleanly.', lt: 'Tvarkyk naujas užklausas, būsimas sesijas ir klientų informaciją.' },
+            tags: {
+              top: { ic: '✓', en: '1-tap request approval', lt: 'Greitas užklausų tvirtinimas' },
+              bottom: { ic: '●', en: '1-on-1 & group sessions', lt: 'Individualios ir grupinės sesijos' }
+            }
+          },
+          {
+            src: 'uploads/trainer-calendar.jpg',
+            title: { en: 'Schedule & calendar', lt: 'Kalendorius' },
+            desc: { en: 'Monthly overview with active coaching days and open time slots.', lt: 'Mėnesio vaizdas su pažymėtomis dienomis ir laisvais laikais.' },
+            tags: {
+              top: { ic: '◷', en: 'Live open time slots', lt: 'Laisvų laikų valdymas' },
+              bottom: { ic: '✓', en: 'Easy session tracking', lt: 'Lengvas sesijų stebėjimas' }
+            }
+          },
+          {
+            src: 'uploads/trainer-notifications.jpg',
+            title: { en: 'Notifications', lt: 'Pranešimai' },
+            desc: { en: 'Instant alerts for booking requests, messages and new reviews.', lt: 'Momentiniai pranešimai apie užsakymus, žinutes ir atsiliepimus.' },
+            tags: {
+              top: { ic: '●', en: 'Instant booking alerts', lt: 'Momentiniai pranešimai' },
+              bottom: { ic: '✓', en: 'Never miss a request', lt: 'Nepraleisk nė vienos užklausos' }
+            }
+          },
+          {
+            src: 'uploads/trainer-reviews.jpg',
+            title: { en: 'Client reviews', lt: 'Atsiliepimai' },
+            desc: { en: 'Overall rating breakdown and direct replies to your clients.', lt: 'Bendras reitingas, vertinimai ir atsakymai klientams.' },
+            tags: {
+              top: { ic: '★', en: 'Reviews from real clients', lt: 'Tikrų klientų atsiliepimai' },
+              bottom: { ic: '✦', en: 'Direct client replies', lt: 'Tiesioginiai atsakymai klientams' }
+            }
+          }
+        ]
+      };
+
+      var I18N = {
+        en: {
+          pageTitle: 'Feelfy — Find and Book Your Sports Trainer',
+          metaDesc: 'Find your sports trainer in one app across all of Lithuania: choose by sport and city, compare transparent prices, pick a free slot from a real schedule, and book on your phone.',
+          navHow: 'How it works',
+          navForWho: 'Athletes & Trainers',
+          navCompare: 'Why Feelfy',
+          navFaq: 'FAQ',
+          navCta: 'Early access',
+          langLabel: 'Language',
+          heroTag: 'EARLY ACCESS · ALL OF LITHUANIA',
+          h1Lead: 'Find and book',
+          h1Highlight: 'your sports trainer.',
+          heroDesc: 'Find your sports trainer in one app: choose by sport and city, compare transparent prices, pick a free slot from a real schedule, and book right on your phone.',
+          heroChecks: [
+            'No subscription',
+            'Verified badge for checked trainers',
+            'Real-time schedule booking',
+            'In-app chat & payments'
+          ],
+          heroCta: 'Get early access',
+          heroSecondary: 'How it works',
+          previewLabel: 'App preview',
+          previewDisclaimer: 'App screens are a preview — the final app may look different.',
+          modeAthlete: 'Athlete',
+          modeTrainer: 'Trainer',
+          prevAria: 'Previous screen',
+          nextAria: 'Next screen',
+          menuOpenAria: 'Open menu',
+          menuCloseAria: 'Close menu',
+          ribbonItems: [
+            'Verified badge', 'Real-time calendar', 'No subscription', 'Secure phone payments',
+            'All of Lithuania', 'New sports on request', 'In-app messaging', '1-on-1 & group sessions'
+          ],
+          howKicker: 'HOW IT WORKS',
+          howTitle: 'From search to booked session in three steps',
+          howSub: 'No endless DMs or guessing availability. Everything from finding a coach to paying happens in one clean flow.',
+          howPhotoTag: 'All of Lithuania · Any sport',
+          step1Title: 'Choose sport & trainer',
+          step1Desc: 'Filter trainers by sport, city and individual or group sessions, or find them on the map.',
+          step2Title: 'Pick a real free slot',
+          step2Desc: "Browse your trainer's live calendar, check session length, and pick a time that works for both of you.",
+          step3Title: 'Book & pay on your phone',
+          step3Desc: 'Confirm your training with secure in-app payment, track booking statuses, and message your trainer directly.',
+          whoKicker: 'TWO-SIDED PLATFORM',
+          whoTitle: 'Built for athletes and trainers alike',
+          whoSub: 'Whether you are looking for your next workout or growing your coaching practice, Feelfy streamlines every step.',
+          athTag: 'FOR ATHLETES',
+          athTitle: 'Train smarter with the right coach',
+          athDesc: 'Discover trusted local specialists across any sport in Lithuania and book whenever it fits your week.',
+          athItems: [
+            'Transparent per-session pricing with no monthly fee',
+            'Interactive map of trainers\' training locations',
+            'Verified badge and certificates on trainer profiles',
+            'Choose individual 1-on-1 or group sessions',
+            'Direct in-app messaging and booking status tracking'
+          ],
+          athCta: 'Join as Client',
+          trnTag: 'FOR TRAINERS',
+          trnTitle: 'Focus on coaching, not admin work',
+          trnDesc: 'Get discovered by motivated local clients and run your entire training schedule and earnings from one app.',
+          trnItems: [
+            'Reach new clients searching by sport and city across Lithuania',
+            'Manage open availability, pending requests, and sessions',
+            'Track available balance, monthly income, and payouts',
+            'Build trust with verified badges and client reviews',
+            'Missing your sport? Write to us and we will add it'
+          ],
+          trnCta: 'Join as Trainer',
+          vsKicker: 'WHY SWITCH',
+          vsTitle: 'Stop hunting trainers across chats and tabs',
+          vsSub: 'Pick how people usually search for trainers or manage clients today and compare it side-by-side with Feelfy.',
+          vsTabSocial: 'vs. Facebook / Instagram',
+          vsTabWeb: 'vs. Google / Web search',
+          vsTabOther: 'vs. Classifieds & clubs',
+          vsNewBadge: 'THE FEELFY WAY',
+          vsNewTitle: 'Built for sports coaching',
+          vsNewItems: [
+            'Verified trainers marked with a badge',
+            'Quick search by sport, city, session type & map',
+            'Upfront individual & group pricing — zero guessing',
+            'Live trainer calendar booking in seconds',
+            'Protected phone checkout & clear payout tracking',
+            'The biggest Lithuanian cities & many sports — new ones on request'
+          ],
+          vsOld: {
+            social: {
+              badge: 'SOCIAL MEDIA',
+              title: 'Facebook & Instagram',
+              items: [
+                'Zero qualification verification — anyone can post',
+                'Scrolling dozens of fragmented groups & comments',
+                'Endless "DM me for price" back-and-forth',
+                'Manual time coordination across scattered chats',
+                'Cash or manual bank transfers with no protection',
+                'Bookings and history buried under everyday messages'
+              ]
+            },
+            web: {
+              badge: 'ONLINE SEARCH',
+              title: 'Google & Web search',
+              items: [
+                'No central verification of coaching credentials',
+                'Opening dozens of separate websites and tabs',
+                'Prices often outdated, hidden, or incomplete',
+                'Contact forms and waiting days for a callback',
+                'Manual invoices or cash payments outside any app',
+                'Hard to discover local specialists across Lithuania'
+              ]
+            },
+            other: {
+              badge: 'DIRECTORIES',
+              title: 'Classifieds & gym boards',
+              items: [
+                'Self-reported profiles without document checks',
+                'Outdated ads and rigid, limited sport categories',
+                'Session durations and group rates rarely clear',
+                'Phone calls and manual notebook scheduling',
+                'No protected in-app checkout or booking tracking',
+                'Rare or unverified client reviews'
+              ]
+            }
+          },
+          passCodes: {
+            client: 'CLIENT PASS · LT 2026',
+            trainer: 'TRAINER PASS · LT 2026',
+            both: 'CLIENT + TRAINER PASS · LT 2026'
+          },
+          passTitle: 'Reserve your early access spot',
+          passDesc: 'Be first in line when Feelfy launches across Lithuania on iOS and Android. Missing a sport? Trainers can ask us to add it.',
+          comingSoon: 'coming soon',
+          regLabel: 'Signing up as',
+          roleClient: 'Client',
+          roleTrainer: 'Trainer',
+          roleBoth: 'Both',
+          emailPlaceholder: 'name@example.com',
+          namePlaceholder: 'Name (optional)',
+          cityPlaceholder: 'City (optional)',
+          submitLabel: 'Join early access',
+          sendingLabel: 'Sending...',
+          consentText: 'Get early access and priority launch updates when Feelfy goes live. No spam.',
+          errInvalid: 'Please enter a valid email address.',
+          errDuplicate: 'This email is already on the early access list.',
+          errGeneric: 'Something went wrong. Please try again.',
+          successTitle: "You're on the early access list!",
+          successDesc: "We'll notify you as soon as Feelfy launches across Lithuania.",
+          resetBtn: 'Add another email',
+          faqKicker: 'FAQ',
+          faqTitle: 'Common questions',
+          faqHelp: 'Switch between client and trainer answers. Still have a question? Write us at support@feelfy.app.',
+          faqTabClient: 'For Clients',
+          faqTabTrainer: 'For Trainers',
+          faqs: {
+            client: [
+              { q: 'When does Feelfy launch and which platforms are supported?', a: 'Feelfy is launching soon across all of Lithuania on both iOS (App Store) and Android (Google Play). Everyone on the early access list receives priority notification on launch day.' },
+              { q: 'Is there a monthly subscription fee?', a: 'No. Browsing trainers and comparing profiles is completely free — there is no monthly membership fee, and you only pay per session when you book.' },
+              { q: 'Is everything included in the price?', a: 'Yes. The price you see already includes a small Feelfy service fee. Nothing extra is added when you pay.' },
+              { q: 'Which payment methods can I use?', a: 'Card, PayPal, Revolut Pay or Link. You pay right in the app when you book.' },
+              { q: 'Which cities and sports are available?', a: 'Feelfy is launching in the biggest Lithuanian cities: Vilnius, Kaunas, Klaipėda and more. Many sports are already listed, and new ones are added at trainers\' request.' },
+              { q: 'How are trainers verified?', a: 'Trainers whose identity and qualifications have been checked get a verified badge on their profile, so you always know who you are training with.' },
+              { q: 'Can I book both individual and group sessions?', a: 'Yes. Trainers can offer both 1-on-1 personal training and group sessions, each with clearly displayed prices and duration.' },
+              { q: 'Can I cancel or reschedule a session?', a: 'Yes, right in the app. Cancel in time and the session price is refunded, or simply move your session to another time.' },
+              { q: 'What if the trainer does not confirm my booking?', a: 'Nothing to worry about: if the trainer does not confirm before the session starts, the booking is cancelled automatically and the session price is refunded.' }
+            ],
+            trainer: [
+              { q: 'How do trainers join early access?', a: 'Select "Trainer" or "Both" in the sign-up form above and leave your email and city. We will invite early trainers ahead of the public launch so you can set up your profile first.' },
+              { q: 'How much does Feelfy cost for trainers?', a: 'Joining and getting bookings is free: no subscription, and the Feelfy service fee is paid by the client.' },
+              { q: 'What if my sport is not listed yet?', a: 'Write to us in the app or at support@feelfy.app, and we will add your sport so clients can find you.' },
+              { q: 'Which cities can I coach in?', a: 'Feelfy is launching in the biggest Lithuanian cities: Vilnius, Kaunas, Klaipėda and more. Clients will find you by city and on the map.' },
+              { q: 'How does trainer verification work?', a: 'Upload your coaching certificates and confirm your identity. Once checked, your profile gets a verified badge that helps clients trust you at first sight.' },
+              { q: 'How do I manage my schedule, prices, and individual or group sessions?', a: 'You have full control over your calendar availability, session lengths, and pricing — including separate rates for 1-on-1 and group training.' },
+              { q: 'Do I have to approve every booking?', a: 'No. By default, bookings are confirmed automatically, but you can turn this off in your settings and confirm each one yourself.' },
+              { q: 'How do I get paid?', a: 'Your earnings build up in your balance, and you withdraw them to your bank account whenever you like. Payments are handled securely by Stripe, and your dashboard shows your requests, sessions, reviews and monthly income.' }
+            ]
+          },
+          footerCopy: '© 2026 Feelfy, MB · Vilnius, Lithuania · Agis',
+          privacyLabel: 'Privacy Policy',
+          formPrivacyPre: 'By signing up, you agree to our ',
+          privacyHref: '/privacy#en'
+        },
+        lt: {
+          pageTitle: 'Feelfy — asmeniniai ir sporto treneriai visoje Lietuvoje',
+          metaDesc: 'Vienoje programėlėje atrask savo sporto trenerį visoje Lietuvoje: rinkis pagal sporto šaką ir miestą, matyk skaidrias kainas, laisvus laikus ir rezervuok telefone.',
+          navHow: 'Kaip veikia',
+          navForWho: 'Sportininkams ir treneriams',
+          navCompare: 'Kodėl Feelfy',
+          navFaq: 'DUK',
+          navCta: 'Ankstyva prieiga',
+          langLabel: 'Kalba',
+          heroTag: 'ANKSTYVA PRIEIGA · VISOJE LIETUVOJE',
+          h1Lead: 'Rask ir rezervuok',
+          h1Highlight: 'savo sporto trenerį.',
+          heroDesc: 'Vienoje programėlėje atrask savo sporto trenerį: rinkis pagal sporto šaką ir miestą, matyk skaidrias kainas, laisvą laiką iš realaus tvarkaraščio ir rezervuok telefone.',
+          heroChecks: [
+            'Be prenumeratos',
+            'Ženklelis patikrintiems treneriams',
+            'Rezervacija iš realaus tvarkaraščio',
+            'Susirašinėjimas ir apmokėjimas telefone'
+          ],
+          heroCta: 'Gauti ankstyvą prieigą',
+          heroSecondary: 'Kaip veikia',
+          previewLabel: 'Programėlės vaizdas',
+          previewDisclaimer: 'Ekrano vaizdai yra peržiūra — galutinė programėlė gali skirtis.',
+          modeAthlete: 'Sportininkas',
+          modeTrainer: 'Treneris',
+          prevAria: 'Ankstesnis ekranas',
+          nextAria: 'Kitas ekranas',
+          menuOpenAria: 'Atidaryti meniu',
+          menuCloseAria: 'Uždaryti meniu',
+          ribbonItems: [
+            'Patvirtinto trenerio ženklelis', 'Realus kalendorius', 'Be prenumeratos', 'Saugūs mokėjimai telefone',
+            'Visoje Lietuvoje', 'Naujos šakos paprašius', 'Susirašinėjimas programėlėje', 'Individualios ir grupinės sesijos'
+          ],
+          howKicker: 'KAIP VEIKIA',
+          howTitle: 'Nuo paieškos iki rezervuotos treniruotės per tris žingsnius',
+          howSub: 'Jokių ilgų susirašinėjimų ar spėliojimo dėl laisvų laikų — viskas nuo trenerio paieškos iki apmokėjimo vyksta vienoje vietoje.',
+          howPhotoTag: 'Visoje Lietuvoje · Visos sporto šakos',
+          step1Title: 'Pasirink sportą ir trenerį',
+          step1Desc: 'Filtruok trenerius pagal sporto šaką, miestą ir individualias ar grupines treniruotes arba rask juos žemėlapyje.',
+          step2Title: 'Išsirink laisvą laiką',
+          step2Desc: 'Matyk realų trenerio kalendorių, sesijos trukmę ir iškart rezervuok abiem patogų laiką.',
+          step3Title: 'Rezervuok ir apmokėk telefone',
+          step3Desc: 'Patvirtink treniruotę saugiu apmokėjimu programėlėje, stebėk užsakymo būseną ir bendrauk su treneriu.',
+          whoKicker: 'DVIPUSĖ PLATFORMA',
+          whoTitle: 'Sukurta tiek sportininkams, tiek treneriams',
+          whoSub: 'Ieškai kitos treniruotės ar nori patogiai valdyti savo klientų srautą — Feelfy sutvarko kiekvieną žingsnį.',
+          athTag: 'SPORTININKAMS',
+          athTitle: 'Treniruokis tikslingai su tinkamu treneriu',
+          athDesc: 'Atrask patikimus vietinius specialistus bet kurioje sporto šakoje visoje Lietuvoje ir rezervuok tau patogiu laiku.',
+          athItems: [
+            'Skaidrios sesijų kainos be jokio mėnesinio mokesčio',
+            'Interaktyvus žemėlapis su trenerių treniruočių vietomis',
+            'Patvirtinto trenerio ženklelis ir sertifikatai profiliuose',
+            'Individualios arba grupinės treniruotės',
+            'Tiesioginis susirašinėjimas ir rezervacijų istorija'
+          ],
+          athCta: 'Registruotis kaip klientas',
+          trnTag: 'TRENERIAMS',
+          trnTitle: 'Susitelk į treniravimą, ne administravimą',
+          trnDesc: 'Būk matomas motyvuotiems vietiniams klientams ir valdyk grafiką bei pajamas vienoje programėlėje.',
+          trnItems: [
+            'Pritrauk naujų klientų pagal sportą ir miestą visoje Lietuvoje',
+            'Tvarkyk užimtumą, naujas užklausas ir sesijas',
+            'Stebėk paruoštą išmokėjimui balansą ir mėnesio pajamas',
+            'Kelk pasitikėjimą patvirtintu ženkleliu ir atsiliepimais',
+            'Trūksta tavo sporto šakos? Parašyk mums ir ją pridėsime'
+          ],
+          trnCta: 'Registruotis kaip treneris',
+          vsKicker: 'PALYGINIMAS',
+          vsTitle: 'Nebereikia ieškoti trenerių per dešimtis grupių ir puslapių',
+          vsSub: 'Pasirink, kaip žmonės dažniausiai ieško trenerių ar valdo klientus šiandien, ir palygink tiesiogiai su Feelfy.',
+          vsTabSocial: 'vs. Facebook / Instagram',
+          vsTabWeb: 'vs. Google / Paieška internete',
+          vsTabOther: 'vs. Skelbimai ir klubai',
+          vsNewBadge: 'SU FEELFY',
+          vsNewTitle: 'Sukurta būtent sporto treniruotėms',
+          vsNewItems: [
+            'Patvirtinti treneriai pažymėti ženkleliu',
+            'Greita paieška pagal sportą, miestą, treniruotės tipą ir žemėlapį',
+            'Aiškios individualių ir grupinių sesijų kainos iš anksto',
+            'Rezervacija iš realaus trenerio grafiko per kelias sekundes',
+            'Apsaugotas apmokėjimas telefone ir skaidrus uždarbio sekimas',
+            'Didžiausi Lietuvos miestai ir daug sporto šakų — naujas pridedame paprašius'
+          ],
+          vsOld: {
+            social: {
+              badge: 'SOCIALINIAI TINKLAI',
+              title: 'Facebook ir Instagram',
+              items: [
+                'Jokios kvalifikacijos patikros — skelbtis gali bet kas',
+                'Ilga paieška per dešimtis skirtingų grupių ir komentarų',
+                'Nuolatinis „rašykite į PM dėl kainos“',
+                'Ilgas laiko derinimas susirašinėjant žinutėmis',
+                'Grynieji arba rankiniai pavedimai be jokios apsaugos',
+                'Rezervacijos pasimeta tarp kitų kasdienių žinučių'
+              ]
+            },
+            web: {
+              badge: 'PAIEŠKA INTERNETE',
+              title: 'Google ir pavienės svetainės',
+              items: [
+                'Nėra bendros trenerių kvalifikacijos patikros',
+                'Tenka atsidaryti dešimtis skirtingų puslapių',
+                'Kainos dažnai pasenusios arba išvis nenurodytos',
+                'Užklausos formos ir kelių dienų laukimas atsakymo',
+                'Rankiniai sąskaitų apmokėjimai be vieningos sistemos',
+                'Sunku rasti šalia esančius specialistus visoje Lietuvoje'
+              ]
+            },
+            other: {
+              badge: 'SKELBIMAI',
+              title: 'Skelbimų portalai ir klubai',
+              items: [
+                'Tik paties trenerio surašytas aprašymas be patikros',
+                'Pasenę skelbimai ir ribotos sporto kategorijos',
+                'Dažnai neaiški sesijos trukmė ar grupinių treniruočių kaina',
+                'Skambučiai ir laikų užsirašinėjimas sąsiuvinyje',
+                'Nėra saugaus atsiskaitymo ar rezervacijų sekimo',
+                'Retai pateikiami tikri klientų atsiliepimai'
+              ]
+            }
+          },
+          passCodes: {
+            client: 'KLIENTO LEIDIMAS · LT 2026',
+            trainer: 'TRENERIO LEIDIMAS · LT 2026',
+            both: 'KLIENTO IR TRENERIO LEIDIMAS · LT 2026'
+          },
+          passTitle: 'Rezervuok vietą ankstyvai prieigai',
+          passDesc: 'Būk pirmas, kai Feelfy startuos visoje Lietuvoje iOS ir Android parduotuvėse. Trūksta sporto šakos? Treneriai gali paprašyti ir ją pridėsime.',
+          comingSoon: 'netrukus',
+          regLabel: 'Registruojuosi kaip',
+          roleClient: 'Klientas',
+          roleTrainer: 'Treneris',
+          roleBoth: 'Abu',
+          emailPlaceholder: 'vardas@pastas.lt',
+          namePlaceholder: 'Vardas (nebūtina)',
+          cityPlaceholder: 'Miestas (nebūtina)',
+          submitLabel: 'Gauti ankstyvą prieigą',
+          sendingLabel: 'Siunčiama...',
+          consentText: 'Gauk ankstyvą prieigą ir pirmas sužinok apie Feelfy startą. Jokio brukalo.',
+          errInvalid: 'Įvesk galiojantį el. pašto adresą.',
+          errDuplicate: 'Šis el. paštas jau yra laukiančiųjų sąraše.',
+          errGeneric: 'Nepavyko užregistruoti. Bandyk dar kartą.',
+          successTitle: 'Tu jau ankstyvos prieigos sąraše!',
+          successDesc: 'Pranešime tau iškart, kai tik Feelfy startuos visoje Lietuvoje.',
+          resetBtn: 'Pridėti kitą el. paštą',
+          faqKicker: 'DUK',
+          faqTitle: 'Dažniausi klausimai',
+          faqHelp: 'Pasirink klausimus klientams arba treneriams. Turi kitą klausimą? Parašyk support@feelfy.app.',
+          faqTabClient: 'Klientams',
+          faqTabTrainer: 'Treneriams',
+          faqs: {
+            client: [
+              { q: 'Kada startuoja Feelfy ir kokioms sistemoms bus skirta programėlė?', a: 'Feelfy netrukus startuos visoje Lietuvoje tiek iOS (App Store), tiek Android (Google Play) įrenginiuose. Ankstyvos prieigos sąraše esantys apie startą sužinos patys pirmi.' },
+              { q: 'Ar yra koks nors mėnesinis prenumeratos mokestis?', a: 'Ne. Naršyti trenerius ir lyginti profilius gali visiškai nemokamai — jokio mėnesinio mokesčio nėra, moki tik už rezervuotą treniruotę.' },
+              { q: 'Ar kainoje jau viskas įskaičiuota?', a: 'Taip. Matoma kaina jau su nedideliu Feelfy paslaugos mokesčiu. Mokant nieko papildomai neprisideda.' },
+              { q: 'Kokiais būdais galiu mokėti?', a: 'Kortele, PayPal, Revolut Pay arba Link. Atsiskaitai programėlėje, kai rezervuoji.' },
+              { q: 'Kuriuose miestuose ir kokioms sporto šakoms veiks programėlė?', a: 'Feelfy startuoja didžiausiuose Lietuvos miestuose: Vilniuje, Kaune, Klaipėdoje ir kituose. Sporto šakų jau daug, o naujas pridedame trenerių prašymu.' },
+              { q: 'Kaip tikrinami treneriai?', a: 'Treneriai, kurių tapatybė ir kvalifikacija patikrinta, gauna patvirtinto trenerio ženklelį, tad visada žinai, su kuo treniruojiesi.' },
+              { q: 'Ar galima rezervuoti tiek individualias, tiek grupines treniruotes?', a: 'Taip. Treneriai gali siūlyti tiek individualias, tiek grupines treniruotes — profilyje iškart matysi abiejų tipų kainas ir trukmę.' },
+              { q: 'Ar galiu atšaukti ar perkelti treniruotę?', a: 'Taip, tiesiai programėlėje. Atšaukus laiku, treniruotės kaina grąžinama, o treniruotę gali ir paprasčiausiai perkelti į kitą laiką.' },
+              { q: 'Kas, jei treneris nepatvirtina rezervacijos?', a: 'Nieko neprarasi: jei treneris nepatvirtina iki treniruotės pradžios, rezervacija atšaukiama automatiškai, o treniruotės kaina grąžinama.' }
+            ],
+            trainer: [
+              { q: 'Kaip treneriai gali prisijungti prie ankstyvos prieigos?', a: 'Registracijos formoje viršuje pasirink „Treneris“ arba „Abu“, įrašyk savo el. paštą ir miestą. Trenerius pakviesime dar prieš viešą startą, kad galėtum susikurti profilį pirmas.' },
+              { q: 'Kiek Feelfy kainuoja treneriui?', a: 'Prisijungti ir gauti rezervacijas nemokama: jokios prenumeratos, o Feelfy paslaugos mokestį sumoka klientas.' },
+              { q: 'Ką daryti, jei mano sporto šakos dar nėra sąraše?', a: 'Parašyk mums programėlėje arba support@feelfy.app, ir pridėsime tavo sporto šaką, kad klientai galėtų tave rasti.' },
+              { q: 'Kuriuose miestuose galiu dirbti?', a: 'Feelfy startuoja didžiausiuose Lietuvos miestuose: Vilniuje, Kaune, Klaipėdoje ir kituose. Klientai tave ras pagal miestą ir žemėlapyje.' },
+              { q: 'Kaip vyksta trenerio paskyros ir kvalifikacijos patikra?', a: 'Įkelk savo trenerio sertifikatus ir patvirtink tapatybę. Po patikros tavo profilyje atsiras patvirtinto trenerio ženklelis, kuris padeda klientams pasitikėti tavimi iš pirmo žvilgsnio.' },
+              { q: 'Kaip valdomas grafikas, kainos bei individualios ir grupinės sesijos?', a: 'Pats nustatai savo darbo laiką, treniruočių trukmę ir atskiras kainas individualioms bei grupinėms treniruotėms — viskas atsinaujina iš karto.' },
+              { q: 'Ar turiu patvirtinti kiekvieną rezervaciją?', a: 'Ne. Pagal nutylėjimą rezervacijos patvirtinamos automatiškai, bet nustatymuose gali tai išjungti ir tvirtinti pats.' },
+              { q: 'Kaip ir kada gaunu pinigus?', a: 'Uždarbis kaupiasi tavo balanse, o į banko sąskaitą jį išsiimi kada panorėjęs. Mokėjimus saugiai tvarko Stripe, o skydelyje matai užklausas, sesijas, atsiliepimus ir mėnesio pajamas.' }
+            ]
+          },
+          footerCopy: '© 2026 Feelfy, MB · Vilnius, Lietuva · Agis',
+          privacyLabel: 'Privatumo politika',
+          formPrivacyPre: 'Registruodamasis sutinki su mūsų ',
+          privacyHref: '/privacy#lt'
+        }
+      };
+
+      var state = {
+        lang: 'en',
+        mode: 'athlete',
+        shot: 0,
+        turns: 0,
+        pos: 0,
+        vsTab: 'social',
+        role: 'both',
+        faqTab: 'client',
+        openFaq: 0,
+        submitting: false,
+        submitted: false,
+        errorKey: null
+      };
+
+      // The address decides the language (SportMatch PLAN.md W1/W2 step 4): feelfy.app is
+      // English, and feelfy.app/lt is lt.html, built from this file by scripts/build-lt.mjs
+      // with <html lang="lt">. An older feelfy.app/#lt link still opens Lithuanian.
+      if (document.documentElement.lang === 'lt' || /^#lt$/i.test(window.location.hash)) {
+        state.lang = 'lt';
+      }
+
+      // DOM refs
+      var heroChecksEl = document.getElementById('hero-checks');
+      var ringStageEl = document.getElementById('ring-stage');
+      var phoneTiltEl = document.getElementById('phone-tilt');
+      var phoneRingEl = document.getElementById('phone-ring');
+      var ringStepBadgeEl = document.getElementById('ring-step-badge');
+      var ringTitleEl = document.getElementById('ring-title');
+      var ringDescEl = document.getElementById('ring-desc');
+      var ringDotsEl = document.getElementById('ring-dots');
+      var sideTagTopWrap = document.getElementById('side-tag-top');
+      var sideTagBotWrap = document.getElementById('side-tag-bot');
+      var sideTagTopIcEl = document.getElementById('side-tag-top-ic');
+      var sideTagBotIcEl = document.getElementById('side-tag-bot-ic');
+      var sideTagTopEl = document.getElementById('side-tag-top-txt');
+      var sideTagBotEl = document.getElementById('side-tag-bot-txt');
+      var menuToggleBtn = document.getElementById('menu-toggle');
+      var mobileMenuEl = document.getElementById('mobile-menu');
+      var prevBtn = document.getElementById('prev-btn');
+      var nextBtn = document.getElementById('next-btn');
+
+      var ribbonTrackEl = document.getElementById('ribbon-track');
+      var athListEl = document.getElementById('ath-list');
+      var trnListEl = document.getElementById('trn-list');
+      var vsOldBadgeEl = document.getElementById('vs-old-badge');
+      var vsOldTitleEl = document.getElementById('vs-old-title');
+      var vsOldListEl = document.getElementById('vs-old-list');
+      var vsNewListEl = document.getElementById('vs-new-list');
+      var passCodeEl = document.getElementById('pass-code');
+      var faqCardsEl = document.getElementById('faq-cards');
+      var privacyLinkEl = document.getElementById('privacy-link');
+      var footerCopyEl = document.getElementById('footer-copy');
+
+      var formEl = document.getElementById('waitlist-form');
+      var emailInput = document.getElementById('email-input');
+      var nameInput = document.getElementById('name-input');
+      var cityInput = document.getElementById('city-input');
+      var submitBtn = document.getElementById('submit-btn');
+      var errorEl = document.getElementById('form-error');
+      var successEl = document.getElementById('waitlist-success');
+      var resetBtn = document.getElementById('reset-form-btn');
+
+      // 3D Ring Carousel
+      var tiltCur = { x: 0, y: 0 };
+      var tiltTarget = { x: 0, y: 0 };
+      var dragStart = null;
+      var swipeStart = null;
+
+      function layoutRingFrame() {
+        var narrow = window.innerWidth < 1024;
+        var rx = narrow ? 220 : 248;
+        var rz = narrow ? 800 : 860;
+        var children = phoneRingEl.children;
+        var n = children.length || 6;
+
+        tiltCur.x += (tiltTarget.x - tiltCur.x) * 0.09;
+        tiltCur.y += (tiltTarget.y - tiltCur.y) * 0.09;
+        phoneTiltEl.style.transform = 'rotateY(' + tiltCur.y.toFixed(2) + 'deg) rotateX(' + tiltCur.x.toFixed(2) + 'deg)';
+
+        state.pos += (state.turns - state.pos) * 0.08;
+
+        for (var k = 0; k < children.length; k++) {
+          var el = children[k];
+          var a = (k - state.pos) * 2 * Math.PI / n;
+          var x = rx * Math.sin(a);
+          var z = rz * (Math.cos(a) - 1);
+          var front = (1 + Math.cos(a)) / 2;
+          el.style.transform = 'translate3d(' + x.toFixed(1) + 'px,0,' + z.toFixed(1) + 'px) rotateY(' + (a * 180 / Math.PI).toFixed(2) + 'deg)';
+          var vis = front > 0.45;
+          el.style.opacity = vis ? (0.28 + 0.72 * Math.pow(front, 3)).toFixed(3) : '0';
+          el.style.visibility = vis ? 'visible' : 'hidden';
+          el.style.zIndex = String(Math.round(front * 100));
+          el.style.pointerEvents = front > 0.995 ? 'auto' : 'none';
+        }
+      }
+
+      function animateRing() {
+        layoutRingFrame();
+        requestAnimationFrame(animateRing);
+      }
+
+      var tagSwapTimer = null;
+
+      function updateRingCaption() {
+        var list = SCREENS[state.mode];
+        var idx = state.shot % list.length;
+        var item = list[idx];
+
+        ringStepBadgeEl.textContent = (idx + 1) + '/' + list.length;
+        ringTitleEl.textContent = item.title[state.lang];
+        ringDescEl.textContent = item.desc[state.lang];
+
+        sideTagTopWrap.classList.add('is-updating');
+        sideTagBotWrap.classList.add('is-updating');
+        clearTimeout(tagSwapTimer);
+        sideTagTopIcEl.textContent = item.tags.top.ic;
+        sideTagTopEl.textContent = item.tags.top[state.lang];
+        sideTagBotIcEl.textContent = item.tags.bottom.ic;
+        sideTagBotEl.textContent = item.tags.bottom[state.lang];
+        tagSwapTimer = setTimeout(function () {
+          sideTagTopWrap.classList.remove('is-updating');
+          sideTagBotWrap.classList.remove('is-updating');
+        }, 90);
+
+        ringDotsEl.querySelectorAll('.dot-btn').forEach(function (dot, i) {
+          dot.setAttribute('aria-current', i === idx ? 'true' : 'false');
+          dot.setAttribute('aria-label', list[i].title[state.lang]);
+        });
+
+        phoneRingEl.querySelectorAll('img').forEach(function (img, i) {
+          img.alt = list[i].title[state.lang];
+        });
+      }
+
+      function goShot(delta) {
+        var n = SCREENS[state.mode].length;
+        state.turns += delta;
+        state.shot = ((state.turns % n) + n) % n;
+        updateRingCaption();
+      }
+
+      function jumpShot(targetIdx) {
+        var n = SCREENS[state.mode].length;
+        var diff = targetIdx - state.shot;
+        if (diff > n / 2) diff -= n;
+        if (diff < -n / 2) diff += n;
+        state.turns += diff;
+        state.shot = targetIdx;
+        updateRingCaption();
+      }
+
+      function buildRingSlides() {
+        var list = SCREENS[state.mode];
+        phoneRingEl.innerHTML = '';
+        ringDotsEl.innerHTML = '';
+
+        list.forEach(function (item, idx) {
+          var slide = document.createElement('div');
+          slide.className = 'phone-slide';
+
+          var screen = document.createElement('div');
+          screen.className = 'phone-screen';
+          var img = document.createElement('img');
+          img.src = item.src;
+          img.alt = item.title[state.lang];
+          img.loading = 'eager';
+          screen.appendChild(img);
+
+          var glare = document.createElement('div');
+          glare.className = 'phone-glare';
+
+          slide.appendChild(screen);
+          slide.appendChild(glare);
+          phoneRingEl.appendChild(slide);
+
+          var dot = document.createElement('button');
+          dot.type = 'button';
+          dot.className = 'dot-btn';
+          dot.setAttribute('aria-label', item.title[state.lang]);
+          dot.setAttribute('aria-current', idx === state.shot ? 'true' : 'false');
+          dot.addEventListener('click', function () { jumpShot(idx); });
+          ringDotsEl.appendChild(dot);
+        });
+
+        document.querySelectorAll('.mode-btn').forEach(function (b) {
+          b.setAttribute('aria-pressed', b.getAttribute('data-mode') === state.mode ? 'true' : 'false');
+        });
+
+        updateRingCaption();
+        layoutRingFrame();
+      }
+
+      ringStageEl.addEventListener('pointerdown', function (e) {
+        if (e.target.closest('button')) return;
+        if (window.innerWidth < 1024) {
+          swipeStart = { x: e.clientX, y: e.clientY };
+        } else {
+          dragStart = { x: e.clientX, y: e.clientY };
+        }
+      });
+
+      ringStageEl.addEventListener('pointermove', function (e) {
+        if (!dragStart || window.innerWidth < 1024) return;
+        var dx = e.clientX - dragStart.x;
+        var dy = e.clientY - dragStart.y;
+        tiltTarget.y = Math.max(-14, Math.min(14, dx * 0.12));
+        tiltTarget.x = Math.max(-10, Math.min(10, -dy * 0.08));
+      });
+
+      function endPointer(e) {
+        if (swipeStart && e) {
+          var dx = e.clientX - swipeStart.x;
+          var dy = e.clientY - swipeStart.y;
+          if (Math.abs(dx) > 36 && Math.abs(dx) > Math.abs(dy) * 1.4) {
+            goShot(dx < 0 ? 1 : -1);
+          }
+          swipeStart = null;
+        }
+        dragStart = null;
+        tiltTarget.x = 0;
+        tiltTarget.y = 0;
+      }
+
+      ringStageEl.addEventListener('pointerup', endPointer);
+      ringStageEl.addEventListener('pointerleave', endPointer);
+      ringStageEl.addEventListener('keydown', function (e) {
+        if (e.key === 'ArrowLeft') goShot(-1);
+        if (e.key === 'ArrowRight') goShot(1);
+      });
+
+      prevBtn.addEventListener('click', function () { goShot(-1); });
+      nextBtn.addEventListener('click', function () { goShot(1); });
+
+      function renderHeroChecks() {
+        heroChecksEl.innerHTML = '';
+        I18N[state.lang].heroChecks.forEach(function (txt) {
+          var li = document.createElement('li');
+          li.innerHTML = '<span class="hero-check-ic" aria-hidden="true">' + CHECK_SVG + '</span><span></span>';
+          li.querySelector('span:last-child').textContent = txt;
+          heroChecksEl.appendChild(li);
+        });
+      }
+
+      function renderRibbon() {
+        var items = I18N[state.lang].ribbonItems;
+        ribbonTrackEl.innerHTML = '';
+        for (var repeat = 0; repeat < 2; repeat++) {
+          items.forEach(function (txt) {
+            var span = document.createElement('span');
+            span.className = 'ribbon-item';
+            span.textContent = txt;
+            var dot = document.createElement('span');
+            dot.className = 'ribbon-sep';
+            span.appendChild(dot);
+            ribbonTrackEl.appendChild(span);
+          });
+        }
+      }
+
+      function renderAudienceLists() {
+        var t = I18N[state.lang];
+        athListEl.innerHTML = '';
+        t.athItems.forEach(function (txt) {
+          var li = document.createElement('li');
+          li.innerHTML = '<span class="list-ic" aria-hidden="true">' + CHECK_SVG + '</span><span></span>';
+          li.querySelector('span:last-child').textContent = txt;
+          athListEl.appendChild(li);
+        });
+
+        trnListEl.innerHTML = '';
+        t.trnItems.forEach(function (txt) {
+          var li = document.createElement('li');
+          li.innerHTML = '<span class="list-ic" aria-hidden="true">' + CHECK_SVG + '</span><span></span>';
+          li.querySelector('span:last-child').textContent = txt;
+          trnListEl.appendChild(li);
+        });
+      }
+
+      function renderVs() {
+        var t = I18N[state.lang];
+        var old = t.vsOld[state.vsTab] || t.vsOld.social;
+
+        document.querySelectorAll('.vs-tab').forEach(function (btn) {
+          btn.setAttribute('aria-selected', btn.getAttribute('data-vs') === state.vsTab ? 'true' : 'false');
+        });
+
+        vsNewListEl.innerHTML = '';
+        t.vsNewItems.forEach(function (txt) {
+          var li = document.createElement('li');
+          var m = document.createElement('span');
+          m.className = 'vs-mark';
+          m.setAttribute('aria-hidden', 'true');
+          m.textContent = '✓';
+          var span = document.createElement('span');
+          span.textContent = txt;
+          li.appendChild(m);
+          li.appendChild(span);
+          vsNewListEl.appendChild(li);
+        });
+
+        vsOldBadgeEl.textContent = old.badge;
+        vsOldTitleEl.textContent = old.title;
+
+        vsOldListEl.innerHTML = '';
+        old.items.forEach(function (txt) {
+          var li = document.createElement('li');
+          var m = document.createElement('span');
+          m.className = 'vs-mark';
+          m.setAttribute('aria-hidden', 'true');
+          m.textContent = '✕';
+          var span = document.createElement('span');
+          span.textContent = txt;
+          li.appendChild(m);
+          li.appendChild(span);
+          vsOldListEl.appendChild(li);
+        });
+      }
+
+      function setRole(role) {
+        state.role = role;
+        document.querySelectorAll('.role-opt').forEach(function (b) {
+          b.setAttribute('aria-pressed', b.getAttribute('data-role') === role ? 'true' : 'false');
+        });
+        passCodeEl.textContent = I18N[state.lang].passCodes[role];
+      }
+
+      function renderFaq() {
+        var t = I18N[state.lang];
+        var list = t.faqs[state.faqTab] || t.faqs.client;
+
+        document.querySelectorAll('.faq-tab').forEach(function (btn) {
+          btn.setAttribute('aria-selected', btn.getAttribute('data-faq-tab') === state.faqTab ? 'true' : 'false');
+        });
+
+        faqCardsEl.innerHTML = '';
+        list.forEach(function (item, idx) {
+          var isOpen = state.openFaq === idx;
+          var row = document.createElement('div');
+          row.className = 'faq-row';
+
+          var btn = document.createElement('button');
+          btn.type = 'button';
+          btn.className = 'faq-q';
+          btn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+          btn.setAttribute('aria-controls', 'v5-faq-' + state.faqTab + '-' + idx);
+          btn.innerHTML = '<span></span><span class="faq-ic" aria-hidden="true">+</span>';
+          btn.querySelector('span:first-child').textContent = item.q;
+
+          var ans = document.createElement('div');
+          ans.id = 'v5-faq-' + state.faqTab + '-' + idx;
+          ans.className = 'faq-a' + (isOpen ? ' is-open' : '');
+          ans.textContent = item.a;
+
+          btn.addEventListener('click', function () {
+            state.openFaq = state.openFaq === idx ? -1 : idx;
+            renderFaq();
+          });
+
+          row.appendChild(btn);
+          row.appendChild(ans);
+          faqCardsEl.appendChild(row);
+        });
+      }
+
+      function updateError() {
+        var t = I18N[state.lang];
+        if (!state.errorKey) {
+          errorEl.classList.remove('is-visible');
+          errorEl.textContent = '';
+          emailInput.setAttribute('aria-invalid', 'false');
+        } else {
+          errorEl.textContent = t[state.errorKey];
+          errorEl.classList.add('is-visible');
+          emailInput.setAttribute('aria-invalid', 'true');
+        }
+      }
+
+      function setMenuOpen(open) {
+        if (!menuToggleBtn || !mobileMenuEl) return;
+        mobileMenuEl.classList.toggle('is-open', open);
+        menuToggleBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+        var t = I18N[state.lang];
+        menuToggleBtn.setAttribute('aria-label', open ? t.menuCloseAria : t.menuOpenAria);
+      }
+
+      if (menuToggleBtn && mobileMenuEl) {
+        menuToggleBtn.addEventListener('click', function (e) {
+          e.stopPropagation();
+          setMenuOpen(!mobileMenuEl.classList.contains('is-open'));
+        });
+
+        mobileMenuEl.querySelectorAll('a').forEach(function (link) {
+          link.addEventListener('click', function () {
+            setMenuOpen(false);
+          });
+        });
+
+        document.addEventListener('click', function (e) {
+          if (mobileMenuEl.classList.contains('is-open') && !e.target.closest('.site-nav')) {
+            setMenuOpen(false);
+          }
+        });
+
+        document.addEventListener('keydown', function (e) {
+          if (e.key === 'Escape' && mobileMenuEl.classList.contains('is-open')) {
+            setMenuOpen(false);
+            menuToggleBtn.focus();
+          }
+        });
+
+        window.addEventListener('resize', function () {
+          if (window.innerWidth >= 1024 && mobileMenuEl.classList.contains('is-open')) {
+            setMenuOpen(false);
+          }
+        });
+      }
+
+      function scrollToJoin(targetRole) {
+        setMenuOpen(false);
+        if (targetRole) setRole(targetRole);
+        var isStacked = window.innerWidth < 920;
+        var isTouchOrMobile = isStacked || (window.matchMedia && window.matchMedia('(pointer: coarse)').matches);
+        var el = document.getElementById('waitlist');
+        if (isStacked) {
+          var storesEl = document.querySelector('#waitlist .pass-stores');
+          var targetEl = storesEl || el;
+          if (targetEl) {
+            var navInner = document.querySelector('.site-nav .nav-inner');
+            var navHeight = navInner ? navInner.getBoundingClientRect().height : 66;
+            var targetY = targetEl.getBoundingClientRect().top + window.scrollY - navHeight - 12;
+            window.scrollTo({ top: Math.max(0, targetY), behavior: 'smooth' });
+          }
+        } else if (el) {
+          el.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        }
+        if (!isTouchOrMobile) {
+          setTimeout(function () {
+            if (!state.submitted && emailInput) emailInput.focus({ preventScroll: true });
+          }, 350);
+        }
+      }
+
+      function applyLanguage(nextLang) {
+        state.lang = nextLang;
+
+        // The address follows the language (/ or /lt), keeping the query and an in-page
+        // anchor, and dropping an older #lt or #en, so a shared link opens what was shown.
+        var path = nextLang === 'lt' ? '/lt' : '/';
+        var hash = /^#(lt|en)$/i.test(window.location.hash) ? '' : window.location.hash;
+        if (window.location.pathname !== path || window.location.hash !== hash) {
+          try { history.replaceState(history.state, '', path + window.location.search + hash); } catch (e) {}
+        }
+
+        var t = I18N[nextLang];
+        document.documentElement.lang = nextLang;
+        document.title = t.pageTitle;
+        var metaDesc = document.querySelector('meta[name="description"]');
+        if (metaDesc) metaDesc.setAttribute('content', t.metaDesc);
+
+        document.querySelectorAll('.lang-btn').forEach(function (b) {
+          b.setAttribute('aria-pressed', b.getAttribute('data-lang') === nextLang ? 'true' : 'false');
+        });
+
+        document.querySelectorAll('[data-t]').forEach(function (el) {
+          var k = el.getAttribute('data-t');
+          if (t[k] !== undefined) el.textContent = t[k];
+        });
+
+        emailInput.placeholder = t.emailPlaceholder;
+        nameInput.placeholder = t.namePlaceholder;
+        cityInput.placeholder = t.cityPlaceholder;
+        prevBtn.setAttribute('aria-label', t.prevAria);
+        nextBtn.setAttribute('aria-label', t.nextAria);
+        if (menuToggleBtn && mobileMenuEl) {
+          menuToggleBtn.setAttribute('aria-label', mobileMenuEl.classList.contains('is-open') ? t.menuCloseAria : t.menuOpenAria);
+        }
+        privacyLinkEl.setAttribute('href', t.privacyHref);
+        var formPrivacyLinkEl = document.getElementById('form-privacy-link');
+        if (formPrivacyLinkEl) formPrivacyLinkEl.setAttribute('href', t.privacyHref);
+        footerCopyEl.textContent = t.footerCopy;
+        passCodeEl.textContent = t.passCodes[state.role];
+
+        if (state.submitting) submitBtn.textContent = t.sendingLabel;
+
+        renderHeroChecks();
+        updateRingCaption();
+        renderRibbon();
+        renderAudienceLists();
+        renderVs();
+        renderFaq();
+        updateError();
+      }
+
+      // Bindings
+      document.querySelectorAll('.lang-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          applyLanguage(btn.getAttribute('data-lang'));
+        });
+      });
+
+      document.querySelectorAll('.mode-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var nextMode = btn.getAttribute('data-mode');
+          if (state.mode !== nextMode) {
+            state.mode = nextMode;
+            state.shot = 0;
+            state.turns = 0;
+            state.pos = 0;
+            buildRingSlides();
+          }
+        });
+      });
+
+      document.querySelectorAll('.vs-tab').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          state.vsTab = btn.getAttribute('data-vs');
+          renderVs();
+        });
+      });
+
+      document.querySelectorAll('.role-opt').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          setRole(btn.getAttribute('data-role'));
+        });
+      });
+
+      document.querySelectorAll('.faq-tab').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var next = btn.getAttribute('data-faq-tab');
+          if (state.faqTab !== next) {
+            state.faqTab = next;
+            state.openFaq = 0;
+            renderFaq();
+          }
+        });
+      });
+
+      document.getElementById('hero-primary-btn').addEventListener('click', function () { scrollToJoin(null); });
+      document.getElementById('nav-join-btn').addEventListener('click', function (e) { e.preventDefault(); scrollToJoin(null); });
+      document.getElementById('join-client-btn').addEventListener('click', function () { scrollToJoin('client'); });
+      document.getElementById('join-trainer-btn').addEventListener('click', function () { scrollToJoin('trainer'); });
+
+      emailInput.addEventListener('input', function () {
+        if (state.errorKey) {
+          state.errorKey = null;
+          updateError();
+        }
+      });
+
+      resetBtn.addEventListener('click', function () {
+        state.submitted = false;
+        state.errorKey = null;
+        formEl.style.display = 'block';
+        successEl.classList.remove('is-visible');
+        updateError();
+        emailInput.focus();
+      });
+
+      formEl.addEventListener('submit', async function (e) {
+        e.preventDefault();
+        if (state.submitting || state.submitted) return;
+
+        var email = (emailInput.value || '').trim();
+        if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) {
+          state.errorKey = 'errInvalid';
+          updateError();
+          emailInput.focus();
+          return;
+        }
+
+        state.errorKey = null;
+        state.submitting = true;
+        updateError();
+        submitBtn.disabled = true;
+        submitBtn.textContent = I18N[state.lang].sendingLabel;
+
+        try {
+          var res = await fetch(SUPABASE_URL, {
+            method: 'POST',
+            headers: {
+              'apikey': SUPABASE_KEY,
+              'Authorization': 'Bearer ' + SUPABASE_KEY,
+              'Content-Type': 'application/json',
+              'Prefer': 'return=minimal'
+            },
+            body: JSON.stringify({
+              email: email,
+              name: (nameInput.value || '').trim() || null,
+              city: (cityInput.value || '').trim() || null,
+              role: state.role
+            })
+          });
+
+          if (res.status === 201) {
+            state.submitted = true;
+            emailInput.value = '';
+            nameInput.value = '';
+            cityInput.value = '';
+            formEl.style.display = 'none';
+            successEl.classList.add('is-visible');
+          } else if (res.status === 409) {
+            state.errorKey = 'errDuplicate';
+            updateError();
+          } else {
+            state.errorKey = 'errGeneric';
+            updateError();
+          }
+        } catch (err) {
+          state.errorKey = 'errGeneric';
+          updateError();
+        } finally {
+          state.submitting = false;
+          submitBtn.disabled = false;
+          submitBtn.textContent = I18N[state.lang].submitLabel;
+        }
+      });
+
+      buildRingSlides();
+      applyLanguage(state.lang);
+      layoutRingFrame();
+      requestAnimationFrame(animateRing);
+    })();
+  </script>
+</body>
+</html>

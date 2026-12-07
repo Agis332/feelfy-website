@@ -6,6 +6,9 @@
   <title>Feelfy — Find and Book Your Sports Trainer</title>
   <meta name="description" content="Find your sports trainer in one app across all of Lithuania: choose by sport and city, compare transparent prices, pick a free slot from a real schedule, and book on your phone.">
   <link rel="canonical" href="https://feelfy.app/">
+  <link rel="alternate" hreflang="en" href="https://feelfy.app/">
+  <link rel="alternate" hreflang="lt" href="https://feelfy.app/lt">
+  <link rel="alternate" hreflang="x-default" href="https://feelfy.app/">
 
   <link rel="icon" type="image/png" sizes="192x192" href="uploads/favicon.png">
   <link rel="apple-touch-icon" sizes="180x180" href="uploads/apple-touch-icon.png">
@@ -2653,7 +2656,7 @@
           privacyHref: '/privacy#en'
         },
         lt: {
-          pageTitle: 'Feelfy — Rask ir rezervuok savo sporto trenerį',
+          pageTitle: 'Feelfy — asmeniniai ir sporto treneriai visoje Lietuvoje',
           metaDesc: 'Vienoje programėlėje atrask savo sporto trenerį visoje Lietuvoje: rinkis pagal sporto šaką ir miestą, matyk skaidrias kainas, laisvus laikus ir rezervuok telefone.',
           navHow: 'Kaip veikia',
           navForWho: 'Sportininkams ir treneriams',
@@ -2848,14 +2851,12 @@
         errorKey: null
       };
 
-      try {
-        var saved = localStorage.getItem('feelfy_lang');
-        if (window.location.hash.toLowerCase().indexOf('#lt') === 0) {
-          state.lang = 'lt';
-        } else if (saved === 'lt' || saved === 'en') {
-          state.lang = saved;
-        }
-      } catch (e) {}
+      // The address decides the language (SportMatch PLAN.md W1/W2 step 4): feelfy.app is
+      // English, and feelfy.app/lt is lt.html, built from this file by scripts/build-lt.mjs
+      // with <html lang="lt">. An older feelfy.app/#lt link still opens Lithuanian.
+      if (document.documentElement.lang === 'lt' || /^#lt$/i.test(window.location.hash)) {
+        state.lang = 'lt';
+      }
 
       // DOM refs
       var heroChecksEl = document.getElementById('hero-checks');
@@ -3280,7 +3281,14 @@
 
       function applyLanguage(nextLang) {
         state.lang = nextLang;
-        try { localStorage.setItem('feelfy_lang', nextLang); } catch (e) {}
+
+        // The address follows the language (/ or /lt), keeping the query and an in-page
+        // anchor, and dropping an older #lt or #en, so a shared link opens what was shown.
+        var path = nextLang === 'lt' ? '/lt' : '/';
+        var hash = /^#(lt|en)$/i.test(window.location.hash) ? '' : window.location.hash;
+        if (window.location.pathname !== path || window.location.hash !== hash) {
+          try { history.replaceState(history.state, '', path + window.location.search + hash); } catch (e) {}
+        }
 
         var t = I18N[nextLang];
         document.documentElement.lang = nextLang;
