@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Served for every unknown address (wrangler.toml's not_found_handling), so
+     _headers can't give it a Content-Security-Policy by path: it carries its
+     own here. No script; X-Frame-Options from _headers' /* stops framing. -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; font-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="robots" content="noindex">
+<title>Page not found · Puslapis nerastas</title>
+<link rel="icon" type="image/png" sizes="192x192" href="/uploads/favicon.png">
+<style>
+  /* Self-hosted fonts, as on privacy.html (SportMatch PLAN.md W1 F6). Every
+     path here is absolute, as this page answers at any depth (/lt/x/y). */
+  /* Archivo 700, latin-ext */
+  @font-face { font-family: 'Archivo'; font-style: normal; font-weight: 700; font-display: swap; src: url(/fonts/archivo-latin-ext.woff2) format('woff2'); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+  /* Archivo 700, latin */
+  @font-face { font-family: 'Archivo'; font-style: normal; font-weight: 700; font-display: swap; src: url(/fonts/archivo-latin.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+  /* Mulish 400, latin-ext */
+  @font-face { font-family: 'Mulish'; font-style: normal; font-weight: 400; font-display: swap; src: url(/fonts/mulish-latin-ext.woff2) format('woff2'); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+  /* Mulish 400, latin */
+  @font-face { font-family: 'Mulish'; font-style: normal; font-weight: 400; font-display: swap; src: url(/fonts/mulish-latin.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+  /* Mulish 600, latin-ext */
+  @font-face { font-family: 'Mulish'; font-style: normal; font-weight: 600; font-display: swap; src: url(/fonts/mulish-latin-ext.woff2) format('woff2'); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+  /* Mulish 600, latin */
+  @font-face { font-family: 'Mulish'; font-style: normal; font-weight: 600; font-display: swap; src: url(/fonts/mulish-latin.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+</style>
+<style>
+  /* privacy.html's look (SportMatch PLAN.md W1/W2, the 404.html step). */
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+  body{margin:0;background:#fefdfa;color:#111;font-family:Mulish,system-ui,sans-serif;font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
+  a{color:#1b7cf6;text-decoration:none}
+  a:hover{color:#0f5ec6}
+  .wrap{max-width:680px;margin:0 auto;padding:24px 20px 40px}
+  header{margin-bottom:40px}
+  header img{height:48px;width:auto;display:block}
+  h1{font-family:Archivo,sans-serif;font-weight:700;font-size:clamp(30px,6vw,40px);line-height:1.1;letter-spacing:-0.03em;margin:0 0 24px}
+  p{margin:0 0 18px}
+  .home{font-weight:600}
+  hr{border:0;border-top:1px solid #e8e6df;margin:44px 0}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <a href="/"><img src="/uploads/darkimage.png" alt="Feelfy"></a>
+</header>
+
+<main>
+<section lang="lt">
+  <h1>Puslapis nerastas</h1>
+  <p>Tokio puslapio nėra arba jis buvo perkeltas.</p>
+  <p><a class="home" href="/lt">Į pagrindinį puslapį</a></p>
+</section>
+
+<hr>
+
+<section lang="en">
+  <h1>Page not found</h1>
+  <p>This page doesn't exist or has moved.</p>
+  <p><a class="home" href="/">Go to the home page</a></p>
+</section>
+</main>
+
+</div>
+</body>
+</html>
