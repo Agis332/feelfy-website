@@ -5,7 +5,15 @@
 # Stripe secret key, restricted key or webhook signing secret, or a
 # Supabase access token (sbp_...), secret API key (sb_secret_...) or JWT
 # (the legacy service_role key among them; X21's sbp_ [found],
-# 2026-12-12). The exact root path google-services.json may hold a Google
+# 2026-12-12). Also (X21's other-secrets [found], 2026-12-13) a Resend API
+# key (re_...), a Didit API key (sk_live_... or sk_test_..., with - and _),
+# a Postgres URL with a password (Supabase's SUPABASE_DB_URL), and any
+# value of 16+ characters given to RESEND_API_KEY, EXPO_ACCESS_TOKEN,
+# EXPO_TOKEN, DIDIT_API_KEY or DIDIT_WEBHOOK_SECRET: Expo's token and
+# Didit's webhook secret have no known format, and older Didit keys no
+# prefix, so only a line naming them is caught. A value with a dot
+# (process.env.X, Deno.env.get) is a reference, not a secret, and passes.
+# The exact root path google-services.json may hold a Google
 # key: it carries the Firebase key, which the app needs and which is
 # restricted in the Google Cloud Console instead (X21, decision 5).
 # Publishable keys (pk_..., sb_publishable_...) are not checked. Removed
@@ -23,6 +31,8 @@ export LC_ALL
 GOOGLE_KEY='AIza[0-9A-Za-z_-]{35}'
 STRIPE_SECRET='(sk|rk)_(test|live)_[0-9A-Za-z]{20,}|whsec_[0-9A-Za-z]{20,}'
 SUPABASE_SECRET='sbp_[0-9A-Za-z_]{20,}|sb_secret_[0-9A-Za-z_-]{20,}|eyJ[0-9A-Za-z_-]{10,}\.eyJ[0-9A-Za-z_-]{10,}\.[0-9A-Za-z_-]{20,}'
+OTHER_SECRET='re_[0-9A-Za-z]{8}_[0-9A-Za-z]{24}|sk_(test|live)_[0-9A-Za-z_-]{20,}|postgres(ql)?://[^:/@[:space:]]+:[^@[:space:]]+@'
+NAMED_SECRET="(RESEND_API_KEY|EXPO_ACCESS_TOKEN|EXPO_TOKEN|DIDIT_API_KEY|DIDIT_WEBHOOK_SECRET)[\"']?[[:space:]]*[=:][[:space:]]*[\"']?[0-9A-Za-z_+/=-]{16,}"
 
 if git rev-parse --verify -q HEAD >/dev/null; then
   against=HEAD
@@ -58,9 +68,9 @@ while IFS= read -r f; do
       ;;
   esac
   if [ "$f" = google-services.json ]; then
-    pattern="$STRIPE_SECRET|$SUPABASE_SECRET"
+    pattern="$STRIPE_SECRET|$SUPABASE_SECRET|$OTHER_SECRET|$NAMED_SECRET"
   else
-    pattern="$GOOGLE_KEY|$STRIPE_SECRET|$SUPABASE_SECRET"
+    pattern="$GOOGLE_KEY|$STRIPE_SECRET|$SUPABASE_SECRET|$OTHER_SECRET|$NAMED_SECRET"
   fi
   if added_lines "$f" | grep -E -q -e "$pattern"; then
     found="$found  $f
@@ -73,7 +83,7 @@ EOF
 status=0
 if [ -n "$found" ]; then
   printf '%s' "$found" >&2
-  echo "pre-commit: a Google API key, a Stripe secret or a Supabase token, secret key or JWT was found in the staged lines of the file(s) above; remove it before committing." >&2
+  echo "pre-commit: a secret key, token or password (Google, Stripe, Supabase, Resend, Didit, Expo or a database URL) was found in the staged lines of the file(s) above; remove it before committing." >&2
   status=1
 fi
 if [ -n "$unchecked" ]; then
