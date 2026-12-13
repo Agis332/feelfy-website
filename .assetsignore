@@ -12,3 +12,4 @@ index-v*.html
 image-slot.js
 support.js
 scripts/
+.githooks/

@@ -1,0 +1,84 @@
+#!/bin/sh
+# Feelfy's pre-commit guard (PLAN.md X21, the Google API key work, step 1).
+#
+# Refuses a commit whose staged added lines hold a Google API key, a
+# Stripe secret key, restricted key or webhook signing secret, or a
+# Supabase access token (sbp_...), secret API key (sb_secret_...) or JWT
+# (the legacy service_role key among them; X21's sbp_ [found],
+# 2026-12-12). The exact root path google-services.json may hold a Google
+# key: it carries the Firebase key, which the app needs and which is
+# restricted in the Google Cloud Console instead (X21, decision 5).
+# Publishable keys (pk_..., sb_publishable_...) are not checked. Removed
+# lines are not checked, so a commit that takes a key out passes.
+#
+# On a refusal it prints only the file names and one line, never the
+# matching text or the line. Never bypass it (no --no-verify, no unsetting
+# core.hooksPath): a refused commit means removing the key.
+#
+# Set up once per clone: git config core.hooksPath .githooks
+
+LC_ALL=C
+export LC_ALL
+
+GOOGLE_KEY='AIza[0-9A-Za-z_-]{35}'
+STRIPE_SECRET='(sk|rk)_(test|live)_[0-9A-Za-z]{20,}|whsec_[0-9A-Za-z]{20,}'
+SUPABASE_SECRET='sbp_[0-9A-Za-z_]{20,}|sb_secret_[0-9A-Za-z_-]{20,}|eyJ[0-9A-Za-z_-]{10,}\.eyJ[0-9A-Za-z_-]{10,}\.[0-9A-Za-z_-]{20,}'
+
+if git rev-parse --verify -q HEAD >/dev/null; then
+  against=HEAD
+else
+  against=$(git hash-object -t tree /dev/null)
+fi
+
+# The added lines of one staged file: after its first hunk header, the lines
+# starting with "+". With -U0 there are no context lines, and the "+++"
+# header comes before the first hunk, so it is never read as content. A
+# binary file has no hunk, so nothing is read from it.
+added_lines() {
+  git --literal-pathspecs -c core.quotePath=false diff --cached -U0 \
+    --no-color --no-ext-diff --no-textconv --src-prefix=a/ --dst-prefix=b/ \
+    --diff-filter=ACMR "$against" -- "$1" |
+    sed -n '/^@@/,$p' | grep '^+'
+}
+
+names=$(git -c core.quotePath=false diff --cached --name-only \
+  --diff-filter=ACMR "$against") || exit 1
+
+found=
+unchecked=
+while IFS= read -r f; do
+  [ -z "$f" ] && continue
+  case $f in
+    \"*)
+      # A name git has to quote can't be passed back as a path: refuse
+      # rather than let it through unchecked.
+      unchecked="$unchecked  $f
+"
+      continue
+      ;;
+  esac
+  if [ "$f" = google-services.json ]; then
+    pattern="$STRIPE_SECRET|$SUPABASE_SECRET"
+  else
+    pattern="$GOOGLE_KEY|$STRIPE_SECRET|$SUPABASE_SECRET"
+  fi
+  if added_lines "$f" | grep -E -q -e "$pattern"; then
+    found="$found  $f
+"
+  fi
+done <<EOF
+$names
+EOF
+
+status=0
+if [ -n "$found" ]; then
+  printf '%s' "$found" >&2
+  echo "pre-commit: a Google API key, a Stripe secret or a Supabase token, secret key or JWT was found in the staged lines of the file(s) above; remove it before committing." >&2
+  status=1
+fi
+if [ -n "$unchecked" ]; then
+  printf '%s' "$unchecked" >&2
+  echo "pre-commit: these file names can't be checked; rename them before committing." >&2
+  status=1
+fi
+exit $status
