@@ -1,5 +1,5 @@
 // Feelfy support's decision page for a "Something wrong with the session?"
-// report (SportMatch PLAN.md B53 step 5b), with the texts Agis approved on
+// report (Feelfy PLAN.md B53 step 5b), with the texts Agis approved on
 // 2026-10-26 (B53's step 5a and 5b records). It talks only to the
 // decide-session-report edge function, which allows only the origin
 // https://feelfy.app and answers { error, code } on failure.

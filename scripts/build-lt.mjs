@@ -1,5 +1,5 @@
 // Builds lt.html, the Lithuanian page served at https://feelfy.app/lt, from index.html
-// (SportMatch PLAN.md W1/W2 step 4). index.html stays the only page edited by hand:
+// (Feelfy PLAN.md W1/W2 step 4). index.html stays the only page edited by hand:
 //   node scripts/build-lt.mjs           after every change to index.html, before committing
 //   node scripts/build-lt.mjs --check   exits 1 if lt.html is not what index.html builds
 // The Lithuanian texts come from index.html's own I18N.lt, so the page shows the same text

@@ -26,7 +26,7 @@
 /privacy.html
   Content-Security-Policy: default-src 'none'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'
 
-# The session-report decision page (SportMatch PLAN.md B53 step 5b): its own
+# The session-report decision page (Feelfy PLAN.md B53 step 5b): its own
 # script only, calls only to the decide-session-report function, never cached,
 # indexed or framed, and no Referer. A header set again here is joined to the
 # site-wide one with a comma; for Referrer-Policy the last value, no-referrer,
