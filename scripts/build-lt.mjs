@@ -63,6 +63,8 @@ html = replaceAll(html, /<meta property="og:url" content="https:\/\/feelfy\.app\
 
 // The two Privacy Policy links (the form's and the footer's), as the script sets them.
 html = replaceAll(html, /href="\/privacy#en"/, () => 'href="/privacy#lt"', 'the Privacy Policy link', 2);
+// The footer's Terms and Refund Policy links, the same way.
+html = replaceAll(html, /href="(\/terms|\/refund-policy)#en"/, (m, path) => `href="${path}#lt"`, 'the policy link', 2);
 
 // The language buttons, in the header and the mobile menu.
 html = replaceAll(html, /data-lang="lt" aria-pressed="false"/, () => 'data-lang="lt" aria-pressed="true"', 'the LT button', 2);
